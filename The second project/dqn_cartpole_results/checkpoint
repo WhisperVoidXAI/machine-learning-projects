@@ -1,0 +1,3 @@
+model_checkpoint_path: "dqn_cartpole_final.ckpt"
+all_model_checkpoint_paths: "dqn_cartpole.ckpt"
+all_model_checkpoint_paths: "dqn_cartpole_final.ckpt"
