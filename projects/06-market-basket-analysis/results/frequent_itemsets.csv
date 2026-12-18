@@ -1,0 +1,1002 @@
+support,itemsets,length
+0.25551601423487547,whole milk,1
+0.1934926283680732,other vegetables,1
+0.18393492628368074,rolls/buns,1
+0.17437722419928825,soda,1
+0.13950177935943062,yogurt,1
+0.11052364006100661,bottled water,1
+0.10899847483477376,root vegetables,1
+0.10493136756481952,tropical fruit,1
+0.09852567361464158,shopping bags,1
+0.09395017793594305,sausage,1
+0.08896797153024912,pastry,1
+0.08276563294356888,citrus fruit,1
+0.08052872394509406,bottled beer,1
+0.07981698017285206,newspapers,1
+0.07768174885612608,canned beer,1
+0.07564819522114896,pip fruit,1
+0.07483477376715811,other vegetables + whole milk,2
+0.0722928317234367,fruit/vegetable juice,1
+0.07168276563294357,whipped/sour cream,1
+0.06487036095577021,brown bread,1
+0.06344687341128623,domestic eggs,1
+0.058973055414336555,frankfurter,1
+0.05856634468734113,margarine,1
+0.05805795627859685,coffee,1
+0.05765124555160142,pork,1
+0.05663446873411286,rolls/buns + whole milk,2
+0.05602440264361973,whole milk + yogurt,2
+0.05541433655312659,butter,1
+0.05327910523640061,curd,1
+0.05246568378240976,beef,1
+0.05236400610066091,napkins,1
+0.04961870869344179,chocolate,1
+0.048906964921199794,root vegetables + whole milk,2
+0.04809354346720895,frozen vegetables,1
+0.047381799694966954,other vegetables + root vegetables,2
+0.04341637010676157,other vegetables + yogurt,2
+0.04290798169801729,chicken,1
+0.042602948652770714,other vegetables + rolls/buns,2
+0.04229791560752415,tropical fruit + whole milk,2
+0.042094560244026434,white bread,1
+0.040061006609049314,soda + whole milk,2
+0.03965429588205389,cream cheese,1
+0.038434163701067614,waffles,1
+0.03833248601931876,rolls/buns + soda,2
+0.03782409761057448,salty snack,1
+0.037417386883579054,long life bakery product,1
+0.03711235383833249,dessert,1
+0.035892221657346214,other vegetables + tropical fruit,2
+0.03436705643111337,rolls/buns + yogurt,2
+0.03436705643111337,bottled water + whole milk,2
+0.03385866802236909,sugar,1
+0.03345195729537367,UHT-milk,1
+0.033248601931875954,hamburger meat,1
+0.033248601931875954,berries,1
+0.033248601931875954,pastry + whole milk,2
+0.03294356888662939,hygiene articles,1
+0.032740213523131674,other vegetables + soda,2
+0.032231825114387394,whipped/sour cream + whole milk,2
+0.031011692933401117,onions,1
+0.030604982206405694,rolls/buns + sausage,2
+0.030503304524656837,citrus fruit + whole milk,2
+0.03040162684290798,specialty chocolate,1
+0.030096593797661414,pip fruit + whole milk,2
+0.029994916115912557,domestic eggs + whole milk,2
+0.0298932384341637,sausage + whole milk,2
+0.0298932384341637,candy,1
+0.029283172343670564,tropical fruit + yogurt,2
+0.028978139298423997,bottled water + soda,2
+0.02887646161667514,other vegetables + whipped/sour cream,2
+0.02887646161667514,citrus fruit + other vegetables,2
+0.02836807320793086,frozen meals,1
+0.02836807320793086,misc. beverages,1
+0.02806304016268429,oil,1
+0.027961362480935434,butter milk,1
+0.02755465175394001,butter + whole milk,2
+0.027351296390442297,soda + yogurt,2
+0.027351296390442297,specialty bar,1
+0.027351296390442297,newspapers + whole milk,2
+0.026944585663446874,other vegetables + sausage,2
+0.026639552618200304,fruit/vegetable juice + whole milk,2
+0.026131164209456024,other vegetables + pip fruit,2
+0.026131164209456024,curd + whole milk,2
+0.026029486527707167,beverages,1
+0.026029486527707167,ham,1
+0.025826131164209457,meat,1
+0.025826131164209457,root vegetables + yogurt,2
+0.02521606507371632,brown bread + whole milk,2
+0.025012709710218607,ice cream,1
+0.024809354346720894,bottled water + other vegetables,2
+0.024605998983223184,rolls/buns + tropical fruit,2
+0.024605998983223184,shopping bags + soda,2
+0.024504321301474327,hard cheese,1
+0.024504321301474327,sliced cheese,1
+0.024504321301474327,shopping bags + whole milk,2
+0.024300965937976614,rolls/buns + root vegetables,2
+0.024300965937976614,sausage + soda,2
+0.024199288256227757,bottled water + rolls/buns,2
+0.024199288256227757,margarine + whole milk,2
+0.023284189120488054,cat food,1
+0.023182511438739197,other vegetables + root vegetables + whole milk,3
+0.023182511438739197,other vegetables + shopping bags,2
+0.022979156075241484,bottled water + yogurt,2
+0.02257244534824606,other vegetables + pastry,2
+0.022369089984748347,grapes,1
+0.02226741230299949,domestic eggs + other vegetables,2
+0.02226741230299949,other vegetables + whole milk + yogurt,3
+0.022165734621250637,pork + whole milk,2
+0.021657346212506354,citrus fruit + yogurt,2
+0.021657346212506354,other vegetables + pork,2
+0.02125063548551093,beef + whole milk,2
+0.021047280122013217,pastry + soda,2
+0.021047280122013217,fruit/vegetable juice + other vegetables,2
+0.021047280122013217,chewing gum,1
+0.021047280122013217,root vegetables + tropical fruit,2
+0.02094560244026436,pastry + rolls/buns,2
+0.020843924758515507,soda + tropical fruit,2
+0.02074224707676665,whipped/sour cream + yogurt,2
+0.020538891713268937,frankfurter + whole milk,2
+0.02043721403152008,pip fruit + tropical fruit,2
+0.02043721403152008,bottled beer + whole milk,2
+0.02043721403152008,frozen vegetables + whole milk,2
+0.020030503304524657,butter + other vegetables,2
+0.0199288256227758,citrus fruit + tropical fruit,2
+0.019725470259278087,napkins + whole milk,2
+0.019725470259278087,margarine + other vegetables,2
+0.019725470259278087,newspapers + rolls/buns,2
+0.019725470259278087,beef + other vegetables,2
+0.019623792577529234,sausage + yogurt,2
+0.019522114895780377,rolls/buns + shopping bags,2
+0.019318759532282664,newspapers + other vegetables,2
+0.019217081850533807,detergent,1
+0.019217081850533807,frankfurter + rolls/buns,2
+0.019217081850533807,red/blush wine,1
+0.019013726487036097,white wine,1
+0.018708693441789527,coffee + whole milk,2
+0.018708693441789527,brown bread + other vegetables,2
+0.018708693441789527,fruit/vegetable juice + yogurt,2
+0.01860701576004067,root vegetables + soda,2
+0.018505338078291814,bottled water + tropical fruit,2
+0.01840366039654296,fruit/vegetable juice + soda,2
+0.017996949669547534,pip fruit + yogurt,2
+0.017895271987798677,chicken + other vegetables,2
+0.017895271987798677,other vegetables + rolls/buns + whole milk,3
+0.017895271987798677,pickled vegetables,1
+0.017793594306049824,frozen vegetables + other vegetables,2
+0.017691916624300967,pastry + yogurt,2
+0.017691916624300967,citrus fruit + root vegetables,2
+0.017691916624300967,baking powder,1
+0.017691916624300967,semi-finished bread,1
+0.01759023894255211,chicken + whole milk,2
+0.01759023894255211,dishes,1
+0.017386883579054397,flour,1
+0.017386883579054397,beef + root vegetables,2
+0.01728520589730554,pot plants,1
+0.01728520589730554,curd + yogurt,2
+0.017183528215556684,curd + other vegetables,2
+0.01708185053380783,white bread + whole milk,2
+0.01708185053380783,soft cheese,1
+0.01708185053380783,other vegetables + tropical fruit + whole milk,3
+0.01708185053380783,root vegetables + whipped/sour cream,2
+0.016980172852058974,bottled beer + soda,2
+0.01677681748856126,citrus fruit + rolls/buns,2
+0.016675139806812404,chocolate + whole milk,2
+0.016573462125063547,processed cheese,1
+0.016471784443314694,cream cheese + whole milk,2
+0.016471784443314694,frankfurter + other vegetables,2
+0.01626842907981698,herbs,1
+0.016166751398068124,bottled beer + other vegetables,2
+0.0157600406710727,bottled beer + bottled water,2
+0.015658362989323844,sausage + shopping bags,2
+0.015658362989323844,bottled water + root vegetables,2
+0.015658362989323844,domestic eggs + rolls/buns,2
+0.015556685307574987,pip fruit + root vegetables,2
+0.015556685307574987,rolls/buns + whole milk + yogurt,3
+0.015353329944077275,newspapers + yogurt,2
+0.015251652262328419,shopping bags + yogurt,2
+0.015149974580579562,tropical fruit + whole milk + yogurt,3
+0.015048296898830707,sugar + whole milk,2
+0.015048296898830707,canned fish,1
+0.015048296898830707,pasta,1
+0.01494661921708185,root vegetables + sausage,2
+0.014743263853584139,margarine + rolls/buns,2
+0.014743263853584139,hamburger meat + whole milk,2
+0.014641586171835282,other vegetables + whipped/sour cream + whole milk,3
+0.014641586171835282,newspapers + soda,2
+0.014641586171835282,rolls/buns + whipped/sour cream,2
+0.014641586171835282,butter + yogurt,2
+0.014539908490086425,fruit/vegetable juice + rolls/buns,2
+0.014539908490086425,root vegetables + whole milk + yogurt,3
+0.014539908490086425,brown bread + yogurt,2
+0.01443823080833757,napkins + other vegetables,2
+0.014336553126588714,domestic eggs + root vegetables,2
+0.014336553126588714,domestic eggs + yogurt,2
+0.014234875444839857,seasonal products,1
+0.014234875444839857,margarine + yogurt,2
+0.014234875444839857,bottled water + fruit/vegetable juice,2
+0.014234875444839857,onions + other vegetables,2
+0.013929842399593289,sausage + tropical fruit,2
+0.013929842399593289,pip fruit + rolls/buns,2
+0.013929842399593289,other vegetables + soda + whole milk,3
+0.013828164717844434,hamburger meat + other vegetables,2
+0.013828164717844434,citrus fruit + pip fruit,2
+0.013828164717844434,tropical fruit + whipped/sour cream,2
+0.013828164717844434,canned beer + soda,2
+0.013726487036095577,fruit/vegetable juice + tropical fruit,2
+0.013726487036095577,cream cheese + other vegetables,2
+0.013726487036095577,other vegetables + white bread,2
+0.013726487036095577,dessert + whole milk,2
+0.01362480935434672,pork + root vegetables,2
+0.01362480935434672,bottled beer + rolls/buns,2
+0.01362480935434672,beef + rolls/buns,2
+0.013523131672597865,bottled water + citrus fruit,2
+0.013523131672597865,shopping bags + tropical fruit,2
+0.013523131672597865,chocolate + soda,2
+0.013523131672597865,other vegetables + pip fruit + whole milk,3
+0.013523131672597865,long life bakery product + whole milk,2
+0.013421453990849009,coffee + other vegetables,2
+0.013421453990849009,butter + rolls/buns,2
+0.013319776309100152,pip fruit + soda,2
+0.013218098627351297,cake bar,1
+0.013218098627351297,pastry + tropical fruit,2
+0.013014743263853584,packaged fruit/vegetables,1
+0.013014743263853584,citrus fruit + other vegetables + whole milk,3
+0.012913065582104729,other vegetables + root vegetables + yogurt,3
+0.012913065582104729,butter + root vegetables,2
+0.012811387900355872,citrus fruit + soda,2
+0.012811387900355872,hygiene articles + whole milk,2
+0.012811387900355872,root vegetables + shopping bags,2
+0.012709710218607015,rolls/buns + root vegetables + whole milk,3
+0.012709710218607015,waffles + whole milk,2
+0.012709710218607015,chocolate + other vegetables,2
+0.01260803253685816,brown bread + rolls/buns,2
+0.01260803253685816,brown bread + soda,2
+0.012506354855109304,pastry + sausage,2
+0.012404677173360447,cream cheese + yogurt,2
+0.012404677173360447,domestic eggs + soda,2
+0.012404677173360447,frozen vegetables + yogurt,2
+0.012302999491611592,other vegetables + tropical fruit + yogurt,3
+0.012302999491611592,other vegetables + root vegetables + tropical fruit,3
+0.012302999491611592,napkins + yogurt,2
+0.012302999491611592,domestic eggs + other vegetables + whole milk,3
+0.012201321809862735,other vegetables + rolls/buns + root vegetables,3
+0.012099644128113879,onions + whole milk,2
+0.011997966446365024,bottled water + sausage,2
+0.011997966446365024,napkins + soda,2
+0.011997966446365024,mustard,1
+0.011997966446365024,root vegetables + tropical fruit + whole milk,3
+0.011997966446365024,fruit/vegetable juice + root vegetables,2
+0.011896288764616167,pork + soda,2
+0.011896288764616167,pastry + shopping bags,2
+0.01179461108286731,chocolate + rolls/buns,2
+0.01179461108286731,berries + whole milk,2
+0.01179461108286731,newspapers + tropical fruit,2
+0.011692933401118455,napkins + rolls/buns,2
+0.011692933401118455,beef + yogurt,2
+0.011692933401118455,frozen fish,1
+0.011591255719369599,butter milk + whole milk,2
+0.011591255719369599,soda + whipped/sour cream,2
+0.011591255719369599,frozen vegetables + root vegetables,2
+0.011591255719369599,dessert + other vegetables,2
+0.011489578037620742,other vegetables + rolls/buns + yogurt,3
+0.011489578037620742,newspapers + root vegetables,2
+0.011489578037620742,ham + whole milk,2
+0.011489578037620742,butter + other vegetables + whole milk,3
+0.011387900355871887,canned beer + shopping bags,2
+0.011387900355871887,cling film/bags,1
+0.011387900355871887,domestic eggs + tropical fruit,2
+0.01128622267412303,canned beer + rolls/buns,2
+0.01128622267412303,bottled water + newspapers,2
+0.01128622267412303,oil + whole milk,2
+0.01128622267412303,citrus fruit + sausage,2
+0.01128622267412303,pork + rolls/buns,2
+0.01128622267412303,frankfurter + soda,2
+0.011184544992374174,frankfurter + yogurt,2
+0.011184544992374174,spread cheese,1
+0.011184544992374174,salty snack + whole milk,2
+0.011082867310625319,margarine + root vegetables,2
+0.011082867310625319,liquor,1
+0.010981189628876462,rolls/buns + tropical fruit + whole milk,3
+0.010981189628876462,bottled water + shopping bags,2
+0.010981189628876462,pastry + root vegetables,2
+0.010981189628876462,coffee + rolls/buns,2
+0.010879511947127605,chicken + root vegetables,2
+0.010879511947127605,whipped/sour cream + whole milk + yogurt,3
+0.010879511947127605,citrus fruit + whipped/sour cream,2
+0.010879511947127605,curd + root vegetables,2
+0.010777834265378749,salt,1
+0.010777834265378749,bottled water + other vegetables + whole milk,3
+0.010777834265378749,frozen dessert,1
+0.010777834265378749,other vegetables + sugar,2
+0.010777834265378749,other vegetables + salty snack,2
+0.010777834265378749,pip fruit + sausage,2
+0.010777834265378749,canned vegetables,1
+0.010777834265378749,sliced cheese + whole milk,2
+0.010676156583629894,fruit/vegetable juice + shopping bags,2
+0.010676156583629894,long life bakery product + other vegetables,2
+0.010676156583629894,pastry + pip fruit,2
+0.010676156583629894,brown bread + sausage,2
+0.010676156583629894,brown bread + tropical fruit,2
+0.010574478901881037,berries + yogurt,2
+0.010574478901881037,other vegetables + pastry + whole milk,3
+0.010574478901881037,bottled water + pip fruit,2
+0.01047280122013218,dish cleaner,1
+0.01047280122013218,curd + whipped/sour cream,2
+0.01047280122013218,soda + whole milk + yogurt,3
+0.01047280122013218,fruit/vegetable juice + other vegetables + whole milk,3
+0.010371123538383325,citrus fruit + domestic eggs,2
+0.010371123538383325,citrus fruit + fruit/vegetable juice,2
+0.010371123538383325,citrus fruit + other vegetables + root vegetables,3
+0.010371123538383325,flower (seeds),1
+0.010371123538383325,butter milk + other vegetables,2
+0.010269445856634469,curd + tropical fruit,2
+0.010269445856634469,condensed milk,1
+0.010269445856634469,berries + other vegetables,2
+0.010269445856634469,roll products,1
+0.010269445856634469,bottled water + margarine,2
+0.010269445856634469,soda + white bread,2
+0.010269445856634469,citrus fruit + whole milk + yogurt,3
+0.010167768174885612,frankfurter + root vegetables,2
+0.010167768174885612,other vegetables + pork + whole milk,3
+0.010167768174885612,margarine + soda,2
+0.010167768174885612,butter + whipped/sour cream,2
+0.010167768174885612,brown bread + root vegetables,2
+0.010167768174885612,frozen vegetables + rolls/buns,2
+0.010167768174885612,other vegetables + sausage + whole milk,3
+0.010167768174885612,other vegetables + whipped/sour cream + yogurt,3
+0.010066090493136757,frankfurter + sausage,2
+0.010066090493136757,curd + whole milk + yogurt,3
+0.010066090493136757,napkins + tropical fruit,2
+0.010066090493136757,fruit/vegetable juice + sausage,2
+0.010066090493136757,other vegetables + waffles,2
+0.010066090493136757,curd + rolls/buns,2
+0.010066090493136757,hard cheese + whole milk,2
+0.0099644128113879,meat + other vegetables,2
+0.0099644128113879,oil + other vegetables,2
+0.0099644128113879,domestic eggs + whipped/sour cream,2
+0.0099644128113879,napkins + root vegetables,2
+0.0099644128113879,cream cheese + rolls/buns,2
+0.0099644128113879,butter + tropical fruit,2
+0.0099644128113879,meat + whole milk,2
+0.0099644128113879,coffee + soda,2
+0.009862735129639044,dessert + yogurt,2
+0.009862735129639044,dessert + soda,2
+0.009862735129639044,other vegetables + rolls/buns + soda,3
+0.009862735129639044,curd + other vegetables + whole milk,3
+0.009862735129639044,frozen meals + whole milk,2
+0.009761057447890189,coffee + yogurt,2
+0.009761057447890189,citrus fruit + pastry,2
+0.009761057447890189,citrus fruit + shopping bags,2
+0.009659379766141332,bottled water + whole milk + yogurt,3
+0.009659379766141332,bottled beer + root vegetables,2
+0.009659379766141332,chicken + rolls/buns,2
+0.009659379766141332,brown bread + pastry,2
+0.009659379766141332,frozen vegetables + other vegetables + whole milk,3
+0.009659379766141332,butter + domestic eggs,2
+0.009659379766141332,rolls/buns + sausage + soda,3
+0.009557702084392475,soda + waffles,2
+0.009557702084392475,pork + yogurt,2
+0.009557702084392475,fruit/vegetable juice + pip fruit,2
+0.009557702084392475,pip fruit + whole milk + yogurt,3
+0.009557702084392475,hygiene articles + other vegetables,2
+0.009557702084392475,domestic eggs + sausage,2
+0.00945602440264362,hard cheese + other vegetables,2
+0.00945602440264362,root vegetables + whipped/sour cream + whole milk,3
+0.00945602440264362,other vegetables + pip fruit + tropical fruit,3
+0.00945602440264362,fruit/vegetable juice + whole milk + yogurt,3
+0.00945602440264362,pet care,1
+0.00945602440264362,frankfurter + tropical fruit,2
+0.00945602440264362,onions + root vegetables,2
+0.009354346720894764,salty snack + soda,2
+0.009354346720894764,butter + whole milk + yogurt,3
+0.009354346720894764,brown bread + other vegetables + whole milk,3
+0.009354346720894764,margarine + tropical fruit,2
+0.009354346720894764,pip fruit + shopping bags,2
+0.009354346720894764,coffee + shopping bags,2
+0.009354346720894764,rolls/buns + sausage + whole milk,3
+0.009252669039145907,baking powder + whole milk,2
+0.009252669039145907,photo/film,1
+0.009252669039145907,pip fruit + whipped/sour cream,2
+0.009252669039145907,chocolate + yogurt,2
+0.009252669039145907,beef + other vegetables + whole milk,3
+0.009252669039145907,brown bread + shopping bags,2
+0.009252669039145907,bottled beer + yogurt,2
+0.009252669039145907,margarine + other vegetables + whole milk,3
+0.009150991357397052,rolls/buns + waffles,2
+0.009150991357397052,butter + citrus fruit,2
+0.009150991357397052,bottled water + domestic eggs,2
+0.009150991357397052,citrus fruit + root vegetables + whole milk,3
+0.009150991357397052,pastry + whole milk + yogurt,3
+0.009150991357397052,ham + other vegetables,2
+0.009150991357397052,mayonnaise,1
+0.009049313675648195,citrus fruit + tropical fruit + whole milk,3
+0.009049313675648195,fruit/vegetable juice + whipped/sour cream,2
+0.009049313675648195,sausage + whipped/sour cream,2
+0.009049313675648195,canned beer + other vegetables,2
+0.009049313675648195,white bread + yogurt,2
+0.009049313675648195,domestic eggs + shopping bags,2
+0.009049313675648195,citrus fruit + other vegetables + tropical fruit,3
+0.009049313675648195,berries + whipped/sour cream,2
+0.009049313675648195,other vegetables + sliced cheese,2
+0.009049313675648195,sweet spreads,1
+0.009049313675648195,domestic eggs + pastry,2
+0.009049313675648195,grapes + other vegetables,2
+0.009049313675648195,chocolate marshmallow,1
+0.008947635993899338,candles,1
+0.008947635993899338,detergent + whole milk,2
+0.008947635993899338,bottled water + pastry,2
+0.008947635993899338,bottled water + butter,2
+0.008947635993899338,pip fruit + root vegetables + whole milk,3
+0.008845958312150484,other vegetables + rolls/buns + sausage,3
+0.008845958312150484,cat food + whole milk,2
+0.008845958312150484,rolls/buns + soda + whole milk,3
+0.008845958312150484,butter + soda,2
+0.008845958312150484,canned beer + whole milk,2
+0.008744280630401627,frozen vegetables + tropical fruit,2
+0.008744280630401627,sausage + whole milk + yogurt,3
+0.008744280630401627,bottled water + rolls/buns + whole milk,3
+0.008744280630401627,tropical fruit + white bread,2
+0.008744280630401627,rolls/buns + tropical fruit + yogurt,3
+0.008744280630401627,long life bakery product + yogurt,2
+0.008744280630401627,bottled water + whipped/sour cream,2
+0.00864260294865277,butter + sausage,2
+0.00864260294865277,domestic eggs + pip fruit,2
+0.00864260294865277,bottled water + napkins,2
+0.00864260294865277,hamburger meat + rolls/buns,2
+0.00864260294865277,frozen vegetables + soda,2
+0.00864260294865277,candy + soda,2
+0.00864260294865277,rolls/buns + soda + yogurt,3
+0.008540925266903915,pork + tropical fruit,2
+0.008540925266903915,dog food,1
+0.008540925266903915,margarine + pip fruit,2
+0.008540925266903915,butter milk + yogurt,2
+0.008540925266903915,fruit/vegetable juice + pastry,2
+0.008540925266903915,other vegetables + root vegetables + whipped/sour cream,3
+0.008540925266903915,domestic eggs + root vegetables + whole milk,3
+0.008540925266903915,specialty cheese,1
+0.008540925266903915,pastry + rolls/buns + whole milk,3
+0.008439247585155059,flour + whole milk,2
+0.008439247585155059,newspapers + pastry,2
+0.008439247585155059,beef + citrus fruit,2
+0.008439247585155059,frozen potato products,1
+0.008439247585155059,pip fruit + tropical fruit + whole milk,3
+0.008439247585155059,chicken + other vegetables + whole milk,3
+0.008337569903406202,house keeping products,1
+0.008337569903406202,domestic eggs + margarine,2
+0.008337569903406202,frankfurter + pastry,2
+0.008337569903406202,chicken + soda,2
+0.008337569903406202,brown bread + fruit/vegetable juice,2
+0.008337569903406202,brown bread + citrus fruit,2
+0.008337569903406202,newspapers + other vegetables + whole milk,3
+0.008337569903406202,chicken + yogurt,2
+0.008337569903406202,citrus fruit + newspapers,2
+0.008337569903406202,other vegetables + soda + yogurt,3
+0.008235892221657347,pork + whipped/sour cream,2
+0.008235892221657347,other vegetables + root vegetables + soda,3
+0.008235892221657347,frankfurter + shopping bags,2
+0.008235892221657347,pastry + soda + whole milk,3
+0.008235892221657347,fruit/vegetable juice + newspapers,2
+0.008235892221657347,butter + root vegetables + whole milk,3
+0.008235892221657347,bottled water + brown bread,2
+0.008235892221657347,candy + whole milk,2
+0.008235892221657347,bottled beer + tropical fruit,2
+0.008235892221657347,fruit/vegetable juice + other vegetables + yogurt,3
+0.00813421453990849,root vegetables + tropical fruit + yogurt,3
+0.00813421453990849,turkey,1
+0.00813421453990849,root vegetables + soda + whole milk,3
+0.00813421453990849,UHT-milk + other vegetables,2
+0.00813421453990849,curd + soda,2
+0.00813421453990849,other vegetables + sausage + yogurt,3
+0.00813421453990849,chocolate + tropical fruit,2
+0.00813421453990849,bottled water + other vegetables + yogurt,3
+0.00813421453990849,beef + soda,2
+0.00813421453990849,chocolate + shopping bags,2
+0.00813421453990849,other vegetables + pip fruit + root vegetables,3
+0.00813421453990849,other vegetables + pip fruit + yogurt,3
+0.008032536858159633,domestic eggs + fruit/vegetable juice,2
+0.008032536858159633,newspapers + sausage,2
+0.008032536858159633,sliced cheese + yogurt,2
+0.008032536858159633,chocolate + pastry,2
+0.008032536858159633,bottled water + tropical fruit + whole milk,3
+0.008032536858159633,specialty chocolate + whole milk,2
+0.008032536858159633,bottled water + canned beer,2
+0.008032536858159633,beef + root vegetables + whole milk,3
+0.008032536858159633,butter + fruit/vegetable juice,2
+0.008032536858159633,Instant food products,1
+0.007930859176410779,beef + other vegetables + root vegetables,3
+0.007930859176410779,shopping bags + whipped/sour cream,2
+0.007930859176410779,margarine + rolls/buns + whole milk,3
+0.007930859176410779,long life bakery product + rolls/buns,2
+0.007930859176410779,liquor (appetizer),1
+0.007930859176410779,tropical fruit + whipped/sour cream + whole milk,3
+0.007930859176410779,frozen vegetables + whipped/sour cream,2
+0.007930859176410779,citrus fruit + margarine,2
+0.007930859176410779,root vegetables + white bread,2
+0.007829181494661922,other vegetables + root vegetables + whole milk + yogurt,4
+0.007829181494661922,other vegetables + rolls/buns + tropical fruit,3
+0.007829181494661922,rolls/buns + whipped/sour cream + whole milk,3
+0.007829181494661922,frozen vegetables + fruit/vegetable juice,2
+0.007829181494661922,other vegetables + tropical fruit + whipped/sour cream,3
+0.007829181494661922,curd + pip fruit,2
+0.007829181494661922,bottled beer + sausage,2
+0.007829181494661922,soda + tropical fruit + whole milk,3
+0.007727503812913066,domestic eggs + whole milk + yogurt,3
+0.007727503812913066,herbs + whole milk,2
+0.007727503812913066,root vegetables + sausage + whole milk,3
+0.007727503812913066,herbs + other vegetables,2
+0.007625826131164209,curd + sausage,2
+0.007625826131164209,beef + pork,2
+0.007625826131164209,bottled beer + other vegetables + whole milk,3
+0.007625826131164209,newspapers + rolls/buns + whole milk,3
+0.007625826131164209,butter milk + rolls/buns,2
+0.007625826131164209,beef + tropical fruit,2
+0.007625826131164209,citrus fruit + other vegetables + yogurt,3
+0.007625826131164209,rolls/buns + sliced cheese,2
+0.007625826131164209,long life bakery product + soda,2
+0.007625826131164209,brown bread + pip fruit,2
+0.007625826131164209,butter + pastry,2
+0.007625826131164209,brown bread + newspapers,2
+0.007625826131164209,other vegetables + tropical fruit + whole milk + yogurt,4
+0.007625826131164209,UHT-milk + soda,2
+0.007625826131164209,frankfurter + other vegetables + whole milk,3
+0.007625826131164209,citrus fruit + napkins,2
+0.007625826131164209,other vegetables + shopping bags + whole milk,3
+0.007625826131164209,rice,1
+0.0075241484494153535,soft cheese + whole milk,2
+0.0075241484494153535,frozen meals + other vegetables,2
+0.0075241484494153535,pastry + whipped/sour cream,2
+0.0075241484494153535,curd + pastry,2
+0.0075241484494153535,bottled water + soda + whole milk,3
+0.0075241484494153535,waffles + yogurt,2
+0.0075241484494153535,cream cheese + root vegetables,2
+0.007422470767666497,bottled water + pork,2
+0.007422470767666497,instant coffee,1
+0.007422470767666497,shopping bags + white bread,2
+0.007422470767666497,bottled water + soda + yogurt,3
+0.007422470767666497,UHT-milk + yogurt,2
+0.007422470767666497,fruit/vegetable juice + white bread,2
+0.007320793085917641,berries + soda,2
+0.007320793085917641,domestic eggs + other vegetables + root vegetables,3
+0.007320793085917641,bottled water + other vegetables + rolls/buns,3
+0.007320793085917641,grapes + whole milk,2
+0.007320793085917641,hygiene articles + yogurt,2
+0.007320793085917641,bottled water + root vegetables + whole milk,3
+0.007320793085917641,UHT-milk + bottled water,2
+0.007320793085917641,misc. beverages + soda,2
+0.007320793085917641,butter + pip fruit,2
+0.007320793085917641,soda + sugar,2
+0.007320793085917641,bottled water + coffee,2
+0.007320793085917641,baking powder + other vegetables,2
+0.007320793085917641,bottled water + frankfurter,2
+0.007320793085917641,frozen vegetables + pip fruit,2
+0.007320793085917641,coffee + root vegetables,2
+0.007219115404168785,soda + specialty bar,2
+0.007219115404168785,sausage + tropical fruit + whole milk,3
+0.007219115404168785,popcorn,1
+0.007219115404168785,sausage + white bread,2
+0.007219115404168785,chicken + whipped/sour cream,2
+0.007219115404168785,citrus fruit + rolls/buns + whole milk,3
+0.007219115404168785,other vegetables + soda + tropical fruit,3
+0.007219115404168785,frankfurter + pip fruit,2
+0.007219115404168785,onions + yogurt,2
+0.007219115404168785,napkins + whipped/sour cream,2
+0.007219115404168785,napkins + shopping bags,2
+0.007219115404168785,other vegetables + sausage + soda,3
+0.007219115404168785,cream cheese + tropical fruit,2
+0.007219115404168785,newspapers + whipped/sour cream,2
+0.007219115404168785,rolls/buns + root vegetables + yogurt,3
+0.0071174377224199285,brown bread + frankfurter,2
+0.0071174377224199285,other vegetables + soft cheese,2
+0.0071174377224199285,coffee + tropical fruit,2
+0.0071174377224199285,pickled vegetables + whole milk,2
+0.0071174377224199285,candy + rolls/buns,2
+0.0071174377224199285,margarine + sausage,2
+0.0071174377224199285,margarine + newspapers,2
+0.0071174377224199285,semi-finished bread + whole milk,2
+0.0071174377224199285,bottled water + tropical fruit + yogurt,3
+0.0071174377224199285,citrus fruit + curd,2
+0.0071174377224199285,brown bread + whole milk + yogurt,3
+0.0071174377224199285,bottled water + rolls/buns + yogurt,3
+0.007015760040671073,domestic eggs + frankfurter,2
+0.007015760040671073,oil + root vegetables,2
+0.007015760040671073,pastry + waffles,2
+0.007015760040671073,margarine + whole milk + yogurt,3
+0.007015760040671073,other vegetables + pork + root vegetables,3
+0.007015760040671073,herbs + root vegetables,2
+0.007015760040671073,hygiene articles + soda,2
+0.007015760040671073,other vegetables + root vegetables + tropical fruit + whole milk,4
+0.007015760040671073,napkins + pastry,2
+0.007015760040671073,rolls/buns + sugar,2
+0.007015760040671073,processed cheese + whole milk,2
+0.007015760040671073,misc. beverages + whole milk,2
+0.007015760040671073,bottled beer + fruit/vegetable juice,2
+0.007015760040671073,sausage + sliced cheese,2
+0.007015760040671073,bottled water + other vegetables + root vegetables,3
+0.006914082358922217,coffee + pip fruit,2
+0.006914082358922217,zwieback,1
+0.006914082358922217,sugar + yogurt,2
+0.006914082358922217,fruit/vegetable juice + napkins,2
+0.006914082358922217,ham + rolls/buns,2
+0.006914082358922217,candy + other vegetables,2
+0.006914082358922217,chicken + citrus fruit,2
+0.006914082358922217,meat + rolls/buns,2
+0.006914082358922217,coffee + sausage,2
+0.006914082358922217,newspapers + shopping bags,2
+0.006914082358922217,coffee + pastry,2
+0.006914082358922217,pot plants + whole milk,2
+0.006914082358922217,domestic eggs + tropical fruit + whole milk,3
+0.006914082358922217,domestic eggs + newspapers,2
+0.00681240467717336,chocolate + fruit/vegetable juice,2
+0.00681240467717336,soups,1
+0.00681240467717336,brown bread + domestic eggs,2
+0.00681240467717336,beverages + whole milk,2
+0.00681240467717336,pork + root vegetables + whole milk,3
+0.00681240467717336,other vegetables + root vegetables + sausage,3
+0.00681240467717336,dessert + rolls/buns,2
+0.00681240467717336,napkins + other vegetables + whole milk,3
+0.00681240467717336,cream cheese + soda,2
+0.00681240467717336,onions + rolls/buns,2
+0.00681240467717336,bottled water + rolls/buns + soda,3
+0.00681240467717336,margarine + whipped/sour cream,2
+0.00681240467717336,beef + rolls/buns + whole milk,3
+0.00681240467717336,butter + curd,2
+0.00681240467717336,shopping bags + soda + whole milk,3
+0.00681240467717336,margarine + pastry,2
+0.006710726995424504,hygiene articles + tropical fruit,2
+0.006710726995424504,beef + whipped/sour cream,2
+0.006710726995424504,butter + whipped/sour cream + whole milk,3
+0.006710726995424504,pastry + tropical fruit + whole milk,3
+0.006710726995424504,newspapers + pip fruit,2
+0.006710726995424504,cream cheese + other vegetables + whole milk,3
+0.006710726995424504,napkins + pip fruit,2
+0.006710726995424504,chicken + frozen vegetables,2
+0.006710726995424504,butter + margarine,2
+0.006710726995424504,ham + yogurt,2
+0.006710726995424504,napkins + sausage,2
+0.006710726995424504,berries + tropical fruit,2
+0.006710726995424504,sausage + soda + whole milk,3
+0.006710726995424504,other vegetables + rolls/buns + whipped/sour cream,3
+0.0066090493136756485,butter + rolls/buns + whole milk,3
+0.0066090493136756485,cream cheese + whole milk + yogurt,3
+0.0066090493136756485,butter + other vegetables + root vegetables,3
+0.0066090493136756485,root vegetables + waffles,2
+0.0066090493136756485,soda + tropical fruit + yogurt,3
+0.0066090493136756485,onions + other vegetables + whole milk,3
+0.0066090493136756485,berries + rolls/buns,2
+0.0066090493136756485,other vegetables + pastry + yogurt,3
+0.0066090493136756485,berries + root vegetables,2
+0.0066090493136756485,newspapers + whole milk + yogurt,3
+0.0066090493136756485,domestic eggs + rolls/buns + whole milk,3
+0.0066090493136756485,chocolate + sausage,2
+0.0066090493136756485,pip fruit + white bread,2
+0.0066090493136756485,newspapers + pork,2
+0.0066090493136756485,citrus fruit + frozen vegetables,2
+0.0066090493136756485,fruit/vegetable juice + other vegetables + tropical fruit,3
+0.0066090493136756485,fruit/vegetable juice + other vegetables + root vegetables,3
+0.0066090493136756485,other vegetables + root vegetables + shopping bags,3
+0.006507371631926792,curd + tropical fruit + whole milk,3
+0.006507371631926792,citrus fruit + frankfurter,2
+0.006507371631926792,pork + sausage,2
+0.006507371631926792,brown bread + margarine,2
+0.006507371631926792,finished products,1
+0.006507371631926792,specialty bar + whole milk,2
+0.006507371631926792,vinegar,1
+0.006507371631926792,cat food + other vegetables,2
+0.006507371631926792,rolls/buns + white bread,2
+0.006507371631926792,fruit/vegetable juice + root vegetables + whole milk,3
+0.006507371631926792,citrus fruit + pork,2
+0.006507371631926792,curd + domestic eggs,2
+0.006507371631926792,hamburger meat + yogurt,2
+0.006405693950177936,pork + shopping bags,2
+0.006405693950177936,detergent + other vegetables,2
+0.006405693950177936,root vegetables + whipped/sour cream + yogurt,3
+0.006405693950177936,hard cheese + yogurt,2
+0.006405693950177936,other vegetables + pickled vegetables,2
+0.006405693950177936,cream cheese + whipped/sour cream,2
+0.006405693950177936,margarine + pork,2
+0.006405693950177936,root vegetables + sugar,2
+0.006405693950177936,UHT-milk + rolls/buns,2
+0.006405693950177936,citrus fruit + coffee,2
+0.006405693950177936,frozen vegetables + pork,2
+0.006405693950177936,chicken + tropical fruit,2
+0.006405693950177936,butter + other vegetables + yogurt,3
+0.006405693950177936,pip fruit + tropical fruit + yogurt,3
+0.006405693950177936,beef + newspapers,2
+0.006405693950177936,chocolate + root vegetables,2
+0.006405693950177936,chocolate + citrus fruit,2
+0.006405693950177936,coffee + other vegetables + whole milk,3
+0.006405693950177936,frankfurter + margarine,2
+0.00630401626842908,rolls/buns + shopping bags + soda,3
+0.00630401626842908,other vegetables + sugar + whole milk,3
+0.00630401626842908,beef + pastry,2
+0.00630401626842908,long life bakery product + tropical fruit,2
+0.00630401626842908,soda + specialty chocolate,2
+0.00630401626842908,flour + other vegetables,2
+0.00630401626842908,canned beer + sausage,2
+0.00630401626842908,dessert + tropical fruit,2
+0.00630401626842908,pastry + pork,2
+0.00630401626842908,hamburger meat + other vegetables + whole milk,3
+0.00630401626842908,curd + margarine,2
+0.00630401626842908,citrus fruit + tropical fruit + yogurt,3
+0.00630401626842908,citrus fruit + whipped/sour cream + whole milk,3
+0.0062023385866802234,bottled water + frozen vegetables,2
+0.0062023385866802234,salty snack + yogurt,2
+0.0062023385866802234,butter + chocolate,2
+0.0062023385866802234,butter + tropical fruit + whole milk,3
+0.0062023385866802234,pip fruit + rolls/buns + whole milk,3
+0.0062023385866802234,fruit/vegetable juice + long life bakery product,2
+0.0062023385866802234,dessert + shopping bags,2
+0.0062023385866802234,tropical fruit + whipped/sour cream + yogurt,3
+0.0062023385866802234,other vegetables + rolls/buns + root vegetables + whole milk,4
+0.0062023385866802234,pork + rolls/buns + whole milk,3
+0.0062023385866802234,cat food + yogurt,2
+0.0062023385866802234,chicken + domestic eggs,2
+0.0062023385866802234,beef + margarine,2
+0.0062023385866802234,frankfurter + whole milk + yogurt,3
+0.0062023385866802234,fruit/vegetable juice + margarine,2
+0.0062023385866802234,beef + bottled water,2
+0.0062023385866802234,frozen meals + yogurt,2
+0.0062023385866802234,napkins + newspapers,2
+0.0062023385866802234,frankfurter + whipped/sour cream,2
+0.0062023385866802234,curd + root vegetables + whole milk,3
+0.0062023385866802234,frozen vegetables + root vegetables + whole milk,3
+0.0062023385866802234,frozen meals + soda,2
+0.0062023385866802234,bottled water + other vegetables + tropical fruit,3
+0.0062023385866802234,hamburger meat + root vegetables,2
+0.006100660904931368,napkins + whole milk + yogurt,3
+0.006100660904931368,other vegetables + pastry + rolls/buns,3
+0.006100660904931368,ice cream + soda,2
+0.006100660904931368,female sanitary products,1
+0.006100660904931368,bottled beer + bottled water + whole milk,3
+0.006100660904931368,hygiene articles + napkins,2
+0.006100660904931368,pasta + whole milk,2
+0.006100660904931368,other vegetables + specialty chocolate,2
+0.006100660904931368,curd + other vegetables + yogurt,3
+0.006100660904931368,chocolate + pip fruit,2
+0.006100660904931368,pip fruit + pork,2
+0.006100660904931368,coffee + whipped/sour cream,2
+0.006100660904931368,frozen vegetables + whole milk + yogurt,3
+0.006100660904931368,frozen vegetables + other vegetables + root vegetables,3
+0.006100660904931368,bottled beer + citrus fruit,2
+0.006100660904931368,fruit/vegetable juice + soda + whole milk,3
+0.006100660904931368,bottled beer + margarine,2
+0.006100660904931368,cream cheese + pip fruit,2
+0.006100660904931368,bottled water + curd,2
+0.006100660904931368,grapes + tropical fruit,2
+0.006100660904931368,beef + whole milk + yogurt,3
+0.006100660904931368,tropical fruit + waffles,2
+0.005998983223182512,other vegetables + rolls/buns + whole milk + yogurt,4
+0.005998983223182512,butter + domestic eggs + whole milk,3
+0.005998983223182512,soft cheese + yogurt,2
+0.005998983223182512,citrus fruit + other vegetables + rolls/buns,3
+0.005998983223182512,salty snack + shopping bags,2
+0.005998983223182512,chicken + root vegetables + whole milk,3
+0.005998983223182512,frankfurter + rolls/buns + whole milk,3
+0.005998983223182512,beef + domestic eggs,2
+0.005998983223182512,dishes + other vegetables,2
+0.005998983223182512,domestic eggs + napkins,2
+0.005998983223182512,dessert + fruit/vegetable juice,2
+0.005998983223182512,newspapers + other vegetables + root vegetables,3
+0.005998983223182512,fruit/vegetable juice + tropical fruit + whole milk,3
+0.005998983223182512,coffee + fruit/vegetable juice,2
+0.005998983223182512,other vegetables + sausage + tropical fruit,3
+0.005998983223182512,rolls/buns + sausage + shopping bags,3
+0.005998983223182512,frozen vegetables + sausage,2
+0.005998983223182512,fruit/vegetable juice + salty snack,2
+0.005998983223182512,rolls/buns + sausage + yogurt,3
+0.005998983223182512,pip fruit + whipped/sour cream + whole milk,3
+0.005998983223182512,kitchen towels,1
+0.005897305541433655,bottled beer + pip fruit,2
+0.005897305541433655,curd + whipped/sour cream + whole milk,3
+0.005897305541433655,curd + rolls/buns + whole milk,3
+0.005897305541433655,domestic eggs + other vegetables + rolls/buns,3
+0.005897305541433655,citrus fruit + other vegetables + pip fruit,3
+0.005897305541433655,bottled water + cream cheese,2
+0.005897305541433655,bottled water + onions,2
+0.005897305541433655,bottled water + citrus fruit + whole milk,3
+0.005897305541433655,hard cheese + rolls/buns,2
+0.005897305541433655,margarine + other vegetables + root vegetables,3
+0.005897305541433655,hygiene articles + rolls/buns,2
+0.005897305541433655,rolls/buns + root vegetables + tropical fruit,3
+0.005897305541433655,ice cream + whole milk,2
+0.005897305541433655,frankfurter + pork,2
+0.005897305541433655,other vegetables + white bread + whole milk,3
+0.005897305541433655,other vegetables + pastry + root vegetables,3
+0.005897305541433655,dessert + sausage,2
+0.005897305541433655,long life bakery product + pastry,2
+0.005795627859684799,hamburger meat + soda,2
+0.005795627859684799,pastry + rolls/buns + yogurt,3
+0.005795627859684799,bottled beer + butter,2
+0.005795627859684799,newspapers + root vegetables + whole milk,3
+0.005795627859684799,dessert + root vegetables,2
+0.005795627859684799,domestic eggs + white bread,2
+0.005795627859684799,beef + butter,2
+0.005795627859684799,long life bakery product + whipped/sour cream,2
+0.005795627859684799,beef + other vegetables + rolls/buns,3
+0.005795627859684799,bottled water + chocolate,2
+0.005795627859684799,butter + chicken,2
+0.005795627859684799,chocolate + waffles,2
+0.005795627859684799,domestic eggs + other vegetables + yogurt,3
+0.005795627859684799,chicken + pork,2
+0.005795627859684799,citrus fruit + rolls/buns + yogurt,3
+0.005795627859684799,brown bread + butter,2
+0.005795627859684799,butter + frozen vegetables,2
+0.005795627859684799,butter + other vegetables + whipped/sour cream,3
+0.005795627859684799,bottled water + fruit/vegetable juice + whole milk,3
+0.005795627859684799,butter + newspapers,2
+0.005795627859684799,citrus fruit + other vegetables + root vegetables + whole milk,4
+0.005795627859684799,dental care,1
+0.0056939501779359435,bottled water + other vegetables + soda,3
+0.0056939501779359435,citrus fruit + domestic eggs + whole milk,3
+0.0056939501779359435,bottled water + hygiene articles,2
+0.0056939501779359435,sausage + shopping bags + soda,3
+0.0056939501779359435,brown bread + tropical fruit + whole milk,3
+0.0056939501779359435,butter + other vegetables + rolls/buns,3
+0.0056939501779359435,brown bread + root vegetables + whole milk,3
+0.0056939501779359435,citrus fruit + cream cheese,2
+0.0056939501779359435,domestic eggs + whipped/sour cream + whole milk,3
+0.0056939501779359435,citrus fruit + root vegetables + tropical fruit,3
+0.0056939501779359435,citrus fruit + other vegetables + whipped/sour cream,3
+0.0056939501779359435,cream cheese + fruit/vegetable juice,2
+0.0056939501779359435,chicken + other vegetables + root vegetables,3
+0.0056939501779359435,root vegetables + tropical fruit + whole milk + yogurt,4
+0.0056939501779359435,cereals,1
+0.0056939501779359435,onions + other vegetables + root vegetables,3
+0.0056939501779359435,onions + tropical fruit,2
+0.0056939501779359435,curd + newspapers,2
+0.0056939501779359435,long life bakery product + other vegetables + whole milk,3
+0.0056939501779359435,margarine + other vegetables + yogurt,3
+0.0056939501779359435,margarine + shopping bags,2
+0.0056939501779359435,pastry + sausage + whole milk,3
+0.0056939501779359435,pastry + root vegetables + whole milk,3
+0.005592272496187087,beef + sausage,2
+0.005592272496187087,newspapers + other vegetables + yogurt,3
+0.005592272496187087,pip fruit + sausage + whole milk,3
+0.005592272496187087,other vegetables + whipped/sour cream + whole milk + yogurt,4
+0.005592272496187087,misc. beverages + other vegetables,2
+0.005592272496187087,sparkling wine,1
+0.005592272496187087,cream cheese + sausage,2
+0.005592272496187087,fruit/vegetable juice + rolls/buns + whole milk,3
+0.005592272496187087,bottled beer + shopping bags,2
+0.005592272496187087,cream cheese + shopping bags,2
+0.005592272496187087,hard cheese + root vegetables,2
+0.005592272496187087,sausage + soda + yogurt,3
+0.005592272496187087,brown bread + pork,2
+0.005592272496187087,citrus fruit + pip fruit + tropical fruit,3
+0.005592272496187087,rolls/buns + specialty chocolate,2
+0.005592272496187087,rolls/buns + specialty bar,2
+0.005592272496187087,cake bar + whole milk,2
+0.005592272496187087,salty snack + tropical fruit,2
+0.005592272496187087,other vegetables + pip fruit + whipped/sour cream,3
+0.005592272496187087,other vegetables + specialty bar,2
+0.005592272496187087,domestic eggs + pork,2
+0.005592272496187087,other vegetables + pork + rolls/buns,3
+0.005592272496187087,citrus fruit + onions,2
+0.005592272496187087,pastry + white bread,2
+0.005592272496187087,root vegetables + sliced cheese,2
+0.005592272496187087,frankfurter + other vegetables + rolls/buns,3
+0.005490594814438231,chocolate + newspapers,2
+0.005490594814438231,candy + yogurt,2
+0.005490594814438231,chocolate + other vegetables + whole milk,3
+0.005490594814438231,newspapers + other vegetables + rolls/buns,3
+0.005490594814438231,beverages + yogurt,2
+0.005490594814438231,frozen meals + tropical fruit,2
+0.005490594814438231,softener,1
+0.005490594814438231,meat + soda,2
+0.005490594814438231,shopping bags + waffles,2
+0.005490594814438231,butter + other vegetables + tropical fruit,3
+0.005490594814438231,curd + other vegetables + root vegetables,3
+0.005490594814438231,butter + pork,2
+0.005490594814438231,whipped/sour cream + white bread,2
+0.005490594814438231,butter milk + tropical fruit,2
+0.005490594814438231,soda + whipped/sour cream + whole milk,3
+0.005490594814438231,other vegetables + pip fruit + root vegetables + whole milk,4
+0.005490594814438231,margarine + sugar,2
+0.005490594814438231,other vegetables + processed cheese,2
+0.005490594814438231,other vegetables + pastry + soda,3
+0.005490594814438231,sauces,1
+0.005388917132689374,hygiene articles + root vegetables,2
+0.005388917132689374,dessert + pastry,2
+0.005388917132689374,long life bakery product + sausage,2
+0.005388917132689374,jam,1
+0.005388917132689374,ham + tropical fruit,2
+0.005388917132689374,other vegetables + shopping bags + soda,3
+0.005388917132689374,other vegetables + shopping bags + yogurt,3
+0.005388917132689374,curd + shopping bags,2
+0.005388917132689374,berries + citrus fruit,2
+0.005388917132689374,pastry + rolls/buns + soda,3
+0.005388917132689374,long life bakery product + shopping bags,2
+0.005388917132689374,rolls/buns + soda + tropical fruit,3
+0.005388917132689374,domestic eggs + pip fruit + whole milk,3
+0.005388917132689374,chewing gum + soda,2
+0.005388917132689374,candy + tropical fruit,2
+0.005388917132689374,canned beer + yogurt,2
+0.005388917132689374,rolls/buns + soft cheese,2
+0.005388917132689374,bottled water + butter + whole milk,3
+0.005388917132689374,bottled beer + rolls/buns + whole milk,3
+0.005388917132689374,bottled water + rolls/buns + tropical fruit,3
+0.005388917132689374,bottled beer + frankfurter,2
+0.005388917132689374,beverages + rolls/buns,2
+0.005388917132689374,other vegetables + sausage + shopping bags,3
+0.0052872394509405184,rolls/buns + shopping bags + whole milk,3
+0.0052872394509405184,meat + sausage,2
+0.0052872394509405184,long life bakery product + root vegetables,2
+0.0052872394509405184,other vegetables + rolls/buns + shopping bags,3
+0.0052872394509405184,frankfurter + fruit/vegetable juice,2
+0.0052872394509405184,chocolate + long life bakery product,2
+0.0052872394509405184,frozen vegetables + other vegetables + yogurt,3
+0.0052872394509405184,curd + tropical fruit + yogurt,3
+0.0052872394509405184,salty snack + sausage,2
+0.0052872394509405184,chicken + sausage,2
+0.0052872394509405184,cream cheese + other vegetables + yogurt,3
+0.0052872394509405184,processed cheese + soda,2
+0.0052872394509405184,citrus fruit + hygiene articles,2
+0.0052872394509405184,root vegetables + shopping bags + whole milk,3
+0.0052872394509405184,bottled water + misc. beverages,2
+0.0052872394509405184,shopping bags + whole milk + yogurt,3
+0.0052872394509405184,curd + other vegetables + tropical fruit,3
+0.0052872394509405184,bottled water + chicken,2
+0.0052872394509405184,chicken + rolls/buns + whole milk,3
+0.0052872394509405184,sliced cheese + tropical fruit,2
+0.0052872394509405184,brown bread + rolls/buns + whole milk,3
+0.0052872394509405184,onions + soda,2
+0.0052872394509405184,dishes + whole milk,2
+0.0052872394509405184,pip fruit + root vegetables + tropical fruit,3
+0.0052872394509405184,meat + yogurt,2
+0.0052872394509405184,napkins + rolls/buns + whole milk,3
+0.0052872394509405184,pip fruit + root vegetables + yogurt,3
+0.0052872394509405184,oil + yogurt,2
+0.005185561769191663,bottled beer + whole milk + yogurt,3
+0.005185561769191663,root vegetables + sausage + yogurt,3
+0.005185561769191663,hard cheese + sausage,2
+0.005185561769191663,other vegetables + root vegetables + whipped/sour cream + whole milk,4
+0.005185561769191663,bottled water + fruit/vegetable juice + soda,3
+0.005185561769191663,domestic eggs + margarine + whole milk,3
+0.005185561769191663,citrus fruit + pip fruit + whole milk,3
+0.005185561769191663,frankfurter + tropical fruit + whole milk,3
+0.005185561769191663,domestic eggs + soda + whole milk,3
+0.005185561769191663,hygiene articles + other vegetables + whole milk,3
+0.005185561769191663,pastry + sugar,2
+0.005185561769191663,hamburger meat + sausage,2
+0.005185561769191663,hygiene articles + shopping bags,2
+0.005185561769191663,spices,1
+0.005185561769191663,mustard + whole milk,2
+0.005185561769191663,bottled beer + brown bread,2
+0.005185561769191663,napkins + pork,2
+0.005185561769191663,other vegetables + semi-finished bread,2
+0.005185561769191663,beverages + other vegetables,2
+0.005185561769191663,frankfurter + white bread,2
+0.005185561769191663,margarine + other vegetables + rolls/buns,3
+0.005185561769191663,domestic eggs + frozen vegetables,2
+0.005185561769191663,bottled beer + napkins,2
+0.005185561769191663,curd + dessert,2
+0.005185561769191663,pastry + salty snack,2
+0.005185561769191663,brown bread + other vegetables + yogurt,3
+0.005185561769191663,salty snack + whipped/sour cream,2
+0.005185561769191663,bottled water + dessert,2
+0.005185561769191663,chicken + newspapers,2
+0.005185561769191663,bottled beer + pork,2
+0.005185561769191663,bottled water + soda + tropical fruit,3
+0.005185561769191663,beef + other vegetables + yogurt,3
+0.005083884087442806,other vegetables + pip fruit + whole milk + yogurt,4
+0.005083884087442806,waffles + whipped/sour cream,2
+0.005083884087442806,bottled water + citrus fruit + other vegetables,3
+0.005083884087442806,bottled beer + bottled water + soda,3
+0.005083884087442806,sausage + whipped/sour cream + whole milk,3
+0.005083884087442806,fruit/vegetable juice + other vegetables + whole milk + yogurt,4
+0.005083884087442806,butter milk + pip fruit,2
+0.005083884087442806,butter + citrus fruit + whole milk,3
+0.005083884087442806,brown bread + soda + whole milk,3
+0.005083884087442806,cream cheese + domestic eggs,2
+0.005083884087442806,cream cheese + curd,2
+0.005083884087442806,frankfurter + root vegetables + whole milk,3
+0.005083884087442806,frozen vegetables + rolls/buns + whole milk,3
+0.005083884087442806,domestic eggs + other vegetables + whipped/sour cream,3
+0.005083884087442806,domestic eggs + other vegetables + soda,3
+0.005083884087442806,chewing gum + whole milk,2
+0.005083884087442806,coffee + whole milk + yogurt,3
+0.005083884087442806,chocolate + soda + whole milk,3
+0.005083884087442806,canned fish + other vegetables,2
+0.005083884087442806,sliced cheese + soda,2
+0.005083884087442806,bottled water + other vegetables + sausage,3
+0.005083884087442806,butter milk + root vegetables,2
+0.005083884087442806,coffee + frankfurter,2
+0.005083884087442806,fruit/vegetable juice + soda + yogurt,3
+0.005083884087442806,newspapers + rolls/buns + yogurt,3
+0.005083884087442806,other vegetables + pip fruit + rolls/buns,3
+0.005083884087442806,other vegetables + pastry + tropical fruit,3
+0.005083884087442806,onions + whipped/sour cream,2
+0.005083884087442806,oil + rolls/buns,2
+0.005083884087442806,newspapers + tropical fruit + whole milk,3
+0.005083884087442806,oil + other vegetables + whole milk,3
+0.005083884087442806,frankfurter + frozen vegetables,2
+0.005083884087442806,frozen vegetables + margarine,2
+0.005083884087442806,pastry + pip fruit + whole milk,3
+0.005083884087442806,meat + root vegetables,2
+0.005083884087442806,beef + fruit/vegetable juice,2
+0.005083884087442806,ham + white bread,2
+0.005083884087442806,ice cream + other vegetables,2
+0.005083884087442806,liver loaf,1
+0.005083884087442806,curd cheese,1
+0.005083884087442806,cleaner,1

@@ -1,0 +1,24 @@
+[project]
+name = "machine-learning-projects"
+version = "2.0.0"
+description = "Seven end-to-end machine learning projects: classification, reinforcement learning, Arabic NLP, regression, association rules and an ML-powered API."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"projects/*/*.py" = ["E402"]  # imports follow the sys.path bootstrap line
+
+[tool.ruff.lint.isort]
+known-first-party = ["shared"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning", "ignore::FutureWarning"]

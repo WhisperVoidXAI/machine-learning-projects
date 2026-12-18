@@ -1,0 +1,10 @@
+{
+  "properties": 5000,
+  "test_MAE_JOD": 17531.0,
+  "test_R2": 0.9807,
+  "interval_nominal_coverage": 0.8,
+  "interval_test_coverage_raw": 0.706,
+  "interval_test_coverage": 0.796,
+  "conformal_offset_JOD": 4577.0,
+  "median_interval_width_pct": 23.6
+}

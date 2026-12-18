@@ -1,119 +1,84 @@
-# Machine Learning Projects Portfolio
+# Machine Learning Projects
 
-## Overview
-This repository contains a collection of machine learning projects built using real-world datasets. Each project is organized in its own folder and includes training code, data, and results.
+[![CI](https://github.com/WhisperVoidXAI/machine-learning-projects/actions/workflows/ci.yml/badge.svg)](https://github.com/WhisperVoidXAI/machine-learning-projects/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-## Problem
-Many businesses and individuals struggle with:
-- Extracting meaningful insights from raw data  
-- Building accurate predictive models  
-- Understanding how machine learning works in real-world scenarios  
+Seven end-to-end machine learning projects: medical classification, reinforcement learning, Arabic NLP,
+regression with model explanation, association-rule mining, and a deployed valuation model with an API and
+a dashboard. Each project is a runnable, tested pipeline with reproducible results — not a notebook dump.
 
-Additionally, the lack of practical examples makes it difficult to apply theoretical knowledge effectively.
+<div dir="rtl">
 
-## Solution
-This repository provides hands-on machine learning projects that:
-- Use real-world datasets instead of synthetic data  
-- Demonstrate the full ML workflow (data → training → evaluation)  
-- Offer practical, reusable examples  
+**بالعربية:** سبعة مشاريع تعلم آلي متكاملة: تصنيف طبي، تعلم معزز، معالجة اللغة العربية، انحدار مع تفسير النموذج،
+تحليل سلة المشتريات، ومنصة تقييم عقاري مع واجهة برمجية ولوحة تفاعلية. كل مشروع يعمل بأمر واحد، ويحفظ نتائجه
+ورسومه، ويُختبر آلياً. صُحّحت في هذه النسخة أخطاء منهجية كانت تضخّم النتائج، مثل تسرّب البيانات وتعبئة عمود الهدف.
 
-Each project serves as a standalone use case that can be studied, reused, or extended.
+</div>
 
-## Features
-- 📁 Well-organized project structure  
-- 📊 Real-world datasets  
-- 🤖 Multiple machine learning applications  
-- 🧪 Training results and evaluations included  
-- 🔁 Easy to reuse and extend  
+## Projects
 
-## Tech Stack
-Technologies may vary by project, but commonly include:
-- Python  
-- Scikit-learn  
-- Pandas  
-- NumPy  
-- Matplotlib / Seaborn  
-- Jupyter Notebook  
+| # | Project | Techniques | Key result |
+|---|---|---|---|
+| 01 | [Breast tumour classification](projects/01-breast-cancer-classification) | SVM, logistic regression, random forest, Naive Bayes · stratified CV | **97.9%** accuracy, ROC-AUC **0.995** |
+| 02 | [Deep Q-Network — CartPole](projects/02-dqn-cartpole) | Double DQN, experience replay, target network (PyTorch) | solved; **500/500** return |
+| 03 | [Arabic sentiment analysis](projects/03-arabic-sentiment-analysis) | Arabic normalisation & stemming, weighted lexicon, BiLSTM | 87.6% agreement on 3.9k tweets |
+| 04 | [NYC building ENERGY STAR score](projects/04-building-energy-star-prediction) | gradient boosting, random forest, permutation importance, LIME | MAE **4.3** points (baseline 25.6), R² 0.92 |
+| 05 | [Arabic tweet topic classification](projects/05-arabic-tweet-topic-classification) | TF-IDF word+char n-grams, logistic regression vs BiLSTM | **79.1%** accuracy on 7 topics (leak-free) |
+| 06 | [Market basket analysis](projects/06-market-basket-analysis) | Apriori, association rules, recommendations | 485 rules, top lift 4.7 |
+| 07 | [Real estate price intelligence](projects/07-real-estate-price-intelligence) | XGBoost quantile regression, conformal prediction, FastAPI, Streamlit | R² 0.98, calibrated 80% intervals |
 
-## Results / Output
-- Trained machine learning models  
-- Performance metrics (Accuracy, Precision, Recall, etc.)  
-- Visualizations and analysis  
-- Output files for further use or improvement  
-
-## Use Cases
-These projects can be applied in real-world scenarios such as:
-
-- 🏢 Business:
-  - Sales prediction  
-  - Customer behavior analysis  
-
-- 🏥 Healthcare:
-  - Disease prediction  
-  - Patient data analysis  
-
-- 💰 Finance:
-  - Fraud detection  
-  - Risk analysis  
-
-- 📊 Data Analytics:
-  - Pattern recognition  
-  - Decision support systems  
-
-## Demo
-Suggested demo ideas:
-- Screenshots of model results (charts/graphs)  
-- Short video demonstrating a project  
-- Interactive Jupyter Notebook walkthrough  
-
-## Installation
+## Quick start
 
 ```bash
-# Clone the repository
-git clone https://github.com/WhisperVoidXAI/Machine-learning.git
-
-# Navigate into the folder
-cd Machine-learning
-
-# Install dependencies (if requirements.txt exists)
+git clone https://github.com/WhisperVoidXAI/machine-learning-projects.git
+cd machine-learning-projects
+python -m venv .venv && source .venv/bin/activate       # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-How to Use
-1. Navigate to any project folder
-2. Open the code file or Jupyter Notebook
-3. Run the training process
-4. Review outputs and visualizations
-5. Modify or extend the model as needed
-Project Structure:
-Machine-learning/
-│
-├── Project-1/
-│   ├── data/
-│   ├── model/
-│   ├── results/
-│   └── training_code.py
-│
-├── Project-2/
-│   ├── data/
-│   ├── notebooks/
-│   ├── results/
-│   └── model.py
-│
-└── README.md
+cd projects/01-breast-cancer-classification
+python train.py
+```
 
-Each folder represents an independent project containing:
-- "Data"
-- Training code
-- Results
+Every project has a `train.py` (most accept `--quick`) that writes figures and metrics to its `results/` folder,
+plus a prediction entry point (`predict.py`, `evaluate.py`, `classify_user.py`, `recommend.py`, or the API/app).
 
-Future Improvements:
-- Add a web interface to showcase results
-- Standardize project structure across all folders
-- Provide detailed documentation for each project
-- Deploy models as APIs
-- Improve model performance with advanced techniques
+## Repository layout
 
-Contact Me
-I can build similar projects in AI, automation, and data analysis.
-Feel free to connect with me on LinkedIn:
-https://www.linkedin.com/in/ibrahim-ai-eng/
+```
+machine-learning-projects/
+├── projects/
+│   └── NN-name/
+│       ├── README.md          # problem, method, results (English + Arabic)
+│       ├── train.py           # full pipeline → results/
+│       ├── predict.py …       # inference / demo entry point
+│       ├── data/              # datasets (small, versioned)
+│       ├── results/           # metrics (JSON/CSV) and figures
+│       └── docs/              # original project descriptions and presentations (AR / EN)
+├── shared/                    # Arabic text processing, PyTorch text models, plotting helpers
+├── tests/                     # end-to-end tests for all seven projects
+└── .github/workflows/ci.yml   # ruff + pytest on Python 3.11 / 3.12
+```
+
+## Methodology fixes in this version
+
+* **Data leakage removed** — project 05 over-sampled before the train/test split (inflating accuracy); project 04
+  used columns derived from the target; duplicates are now dropped before splitting.
+* **Target integrity** — project 04 had filled 22% missing *target* values with the mean and trained on them.
+* **Honest baselines and comparisons** — every model is compared with alternatives on the same split.
+* **Calibrated uncertainty** — project 07's "confidence interval" was a fixed ±10%; it is now a conformal
+  prediction interval with verified coverage.
+* **Reproducible code** — no Colab-only paths, no hard-coded `D:\` paths or API keys, fixed random seeds,
+  preprocessing inside pipelines, one command per project.
+
+## Development
+
+```bash
+pip install -r requirements-dev.txt
+ruff check .
+pytest -q            # trains every project in quick mode (~1 minute)
+```
+
+## License
+
+[MIT](LICENSE) © WhisperVoidXAI

@@ -1,0 +1,24 @@
+{
+  "transactions": 9835,
+  "products": 169,
+  "frequent_itemsets": 1001,
+  "rules": 485,
+  "best_rule": "pip fruit + root vegetables \u2192 other vegetables + whole milk",
+  "best_rule_lift": 4.716,
+  "example_recommendations": {
+    "whole milk + butter": [
+      "yogurt",
+      "other vegetables"
+    ],
+    "root vegetables + tropical fruit": [
+      "whole milk",
+      "other vegetables",
+      "yogurt"
+    ],
+    "yogurt + curd": [
+      "tropical fruit",
+      "whole milk",
+      "other vegetables"
+    ]
+  }
+}

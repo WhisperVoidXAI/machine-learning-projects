@@ -1,0 +1,7 @@
+{
+  "episodes": 440,
+  "env_steps": 44539,
+  "best_greedy_eval_return": 500.0,
+  "solved": true,
+  "train_seconds": 176.7
+}

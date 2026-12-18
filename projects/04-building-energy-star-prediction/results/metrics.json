@@ -1,0 +1,15 @@
+{
+  "buildings": 12822,
+  "features": 52,
+  "best_model": "Hist Gradient Boosting",
+  "test_MAE": 4.296111956899172,
+  "test_R2": 0.9230433827049214,
+  "baseline_MAE": 25.636306924516532,
+  "top_features": {
+    "Source EUI (kBtu/ft\u00b2)": 27.172,
+    "Largest Property Use Type": 5.565,
+    "Multifamily Housing - Number of Bedrooms Density (Number per 1,000 ft\u00b2)": 5.019,
+    "Site EUI (kBtu/ft\u00b2)": 2.051,
+    "Multifamily Housing - Number of Residential Living Units in a Mid-Rise Building Density (Number per 1,000 ft\u00b2)": 2.002
+  }
+}

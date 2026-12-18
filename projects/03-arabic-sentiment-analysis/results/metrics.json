@@ -1,0 +1,12 @@
+{
+  "tweets": 19529,
+  "lexicon_stems": 1613,
+  "label_distribution": {
+    "negative": 3205,
+    "neutral": 1354,
+    "positive": 14970
+  },
+  "test_accuracy": 0.8758320532514081,
+  "test_macro_f1": 0.7221957858637674,
+  "best_epoch": 7
+}

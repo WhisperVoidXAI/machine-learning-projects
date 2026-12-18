@@ -1,0 +1,26 @@
+{
+  "tweets": 14850,
+  "classes": [
+    "Business",
+    "Economy",
+    "News",
+    "Politics",
+    "Social",
+    "Sports",
+    "Technology"
+  ],
+  "best_model": "TF-IDF + logistic regression",
+  "models": {
+    "TF-IDF + logistic regression": {
+      "accuracy": 0.7906,
+      "macro_f1": 0.7179,
+      "weighted_f1": 0.7903
+    },
+    "BiLSTM": {
+      "accuracy": 0.6842,
+      "macro_f1": 0.6144,
+      "weighted_f1": 0.7008
+    }
+  },
+  "lstm_best_epoch": 5
+}

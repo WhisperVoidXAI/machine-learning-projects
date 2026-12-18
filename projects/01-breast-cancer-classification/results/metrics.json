@@ -1,0 +1,7 @@
+{
+  "best_model": "SVM (RBF kernel)",
+  "test_accuracy": 0.9790209790209791,
+  "test_roc_auc": 0.9951781970649894,
+  "test_recall_malignant": 0.9433962264150944,
+  "test_f1_malignant": 0.970873786407767
+}

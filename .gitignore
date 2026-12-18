@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Environments & secrets
+.env
+.venv/
+venv/
+env/
+
+# Local data
+*.db
+*.sqlite3
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# trained models are rebuilt with `python train.py` (figures and metrics in results/ are kept)
+results/**/model/
+**/results/model/
+*.joblib
+*.pt
+projects/07-real-estate-price-intelligence/models/
+**/results/example_user/
+!projects/02-dqn-cartpole/results/dqn_cartpole.pt

@@ -1,0 +1,486 @@
+rule,antecedents,consequents,support,confidence,lift,leverage,conviction
+pip fruit + root vegetables → other vegetables + whole milk,pip fruit + root vegetables,other vegetables + whole milk,0.0055,0.3529,4.7163,0.0043,1.4298
+root vegetables + tropical fruit → other vegetables + whole milk,root vegetables + tropical fruit,other vegetables + whole milk,0.007,0.3333,4.4543,0.0054,1.3877
+citrus fruit + root vegetables → other vegetables + whole milk,citrus fruit + root vegetables,other vegetables + whole milk,0.0058,0.3276,4.3775,0.0045,1.3759
+citrus fruit + other vegetables + whole milk → root vegetables,citrus fruit + other vegetables + whole milk,root vegetables,0.0058,0.4453,4.0855,0.0044,1.6063
+root vegetables + whipped/sour cream → other vegetables + whole milk,root vegetables + whipped/sour cream,other vegetables + whole milk,0.0052,0.3036,4.0566,0.0039,1.3284
+root vegetables + yogurt → other vegetables + whole milk,root vegetables + yogurt,other vegetables + whole milk,0.0078,0.3031,4.0509,0.0059,1.3276
+herbs → root vegetables,herbs,root vegetables,0.007,0.4312,3.9565,0.0052,1.5666
+citrus fruit + pip fruit → tropical fruit,citrus fruit + pip fruit,tropical fruit,0.0056,0.4044,3.8541,0.0041,1.5028
+other vegetables + tropical fruit + whole milk → root vegetables,other vegetables + tropical fruit + whole milk,root vegetables,0.007,0.4107,3.7681,0.0052,1.512
+root vegetables + whole milk + yogurt → tropical fruit,root vegetables + whole milk + yogurt,tropical fruit,0.0057,0.3916,3.732,0.0042,1.4712
+other vegetables + pip fruit + whole milk → root vegetables,other vegetables + pip fruit + whole milk,root vegetables,0.0055,0.406,3.725,0.004,1.5
+curd + tropical fruit → yogurt,curd + tropical fruit,yogurt,0.0053,0.5149,3.6906,0.0039,1.7737
+beef + other vegetables → root vegetables,beef + other vegetables,root vegetables,0.0079,0.4021,3.6887,0.0058,1.4901
+onions + other vegetables → root vegetables,onions + other vegetables,root vegetables,0.0057,0.4,3.6698,0.0041,1.485
+fruit/vegetable juice + other vegetables + whole milk → yogurt,fruit/vegetable juice + other vegetables + whole milk,yogurt,0.0051,0.4854,3.4798,0.0036,1.6723
+beef + whole milk → root vegetables,beef + whole milk,root vegetables,0.008,0.378,3.4679,0.0057,1.4325
+other vegetables + pip fruit → tropical fruit,other vegetables + pip fruit,tropical fruit,0.0095,0.3619,3.4486,0.0067,1.4026
+tropical fruit + whole milk + yogurt → root vegetables,tropical fruit + whole milk + yogurt,root vegetables,0.0057,0.3758,3.4481,0.004,1.4275
+root vegetables + tropical fruit + whole milk → yogurt,root vegetables + tropical fruit + whole milk,yogurt,0.0057,0.4746,3.4019,0.004,1.6377
+pip fruit + yogurt → tropical fruit,pip fruit + yogurt,tropical fruit,0.0064,0.3559,3.392,0.0045,1.3897
+citrus fruit + other vegetables → root vegetables,citrus fruit + other vegetables,root vegetables,0.0104,0.3592,3.295,0.0072,1.3904
+citrus fruit + root vegetables + whole milk → other vegetables,citrus fruit + root vegetables + whole milk,other vegetables,0.0058,0.6333,3.2732,0.004,2.1996
+rolls/buns + shopping bags → sausage,rolls/buns + shopping bags,sausage,0.006,0.3073,3.2708,0.0042,1.308
+other vegetables + whole milk + yogurt → tropical fruit,other vegetables + whole milk + yogurt,tropical fruit,0.0076,0.3425,3.2637,0.0053,1.3613
+other vegetables + whipped/sour cream + whole milk → root vegetables,other vegetables + whipped/sour cream + whole milk,root vegetables,0.0052,0.3542,3.2493,0.0036,1.3796
+pip fruit + root vegetables → tropical fruit,pip fruit + root vegetables,tropical fruit,0.0053,0.3399,3.239,0.0037,1.3559
+other vegetables + whole milk + yogurt → root vegetables,other vegetables + whole milk + yogurt,root vegetables,0.0078,0.3516,3.2257,0.0054,1.3742
+tropical fruit + whipped/sour cream → yogurt,tropical fruit + whipped/sour cream,yogurt,0.0062,0.4485,3.2152,0.0043,1.5604
+other vegetables + tropical fruit + whole milk → yogurt,other vegetables + tropical fruit + whole milk,yogurt,0.0076,0.4464,3.2002,0.0052,1.5544
+other vegetables + rolls/buns + whole milk → root vegetables,other vegetables + rolls/buns + whole milk,root vegetables,0.0062,0.3466,3.1798,0.0043,1.3636
+pip fruit + root vegetables + whole milk → other vegetables,pip fruit + root vegetables + whole milk,other vegetables,0.0055,0.6136,3.1714,0.0038,2.0874
+frozen vegetables + other vegetables → root vegetables,frozen vegetables + other vegetables,root vegetables,0.0061,0.3429,3.1455,0.0042,1.3559
+other vegetables + tropical fruit → root vegetables,other vegetables + tropical fruit,root vegetables,0.0123,0.3428,3.1448,0.0084,1.3557
+chicken + whole milk → root vegetables,chicken + whole milk,root vegetables,0.006,0.341,3.1289,0.0041,1.3521
+pip fruit + whipped/sour cream → other vegetables,pip fruit + whipped/sour cream,other vegetables,0.0056,0.6044,3.1236,0.0038,2.0387
+onions + root vegetables → other vegetables,onions + root vegetables,other vegetables,0.0057,0.6022,3.112,0.0039,2.0272
+citrus fruit + root vegetables → tropical fruit,citrus fruit + root vegetables,tropical fruit,0.0057,0.3218,3.0671,0.0038,1.3198
+beef → root vegetables,beef,root vegetables,0.0174,0.3314,3.0404,0.0117,1.3326
+citrus fruit + root vegetables → other vegetables,citrus fruit + root vegetables,other vegetables,0.0104,0.5862,3.0296,0.0069,1.9491
+butter + other vegetables → root vegetables,butter + other vegetables,root vegetables,0.0066,0.3299,3.0271,0.0044,1.3298
+root vegetables + tropical fruit + whole milk → other vegetables,root vegetables + tropical fruit + whole milk,other vegetables,0.007,0.5847,3.0221,0.0047,1.9422
+root vegetables + tropical fruit → other vegetables,root vegetables + tropical fruit,other vegetables,0.0123,0.5845,3.021,0.0082,1.9412
+domestic eggs + other vegetables → root vegetables,domestic eggs + other vegetables,root vegetables,0.0073,0.3288,3.0163,0.0049,1.3274
+root vegetables + yogurt → tropical fruit,root vegetables + yogurt,tropical fruit,0.0081,0.315,3.0016,0.0054,1.3066
+fruit/vegetable juice + other vegetables → tropical fruit,fruit/vegetable juice + other vegetables,tropical fruit,0.0066,0.314,2.9925,0.0044,1.3048
+citrus fruit + other vegetables → tropical fruit,citrus fruit + other vegetables,tropical fruit,0.009,0.3134,2.9865,0.006,1.3036
+other vegetables + pork → root vegetables,other vegetables + pork,root vegetables,0.007,0.3239,2.972,0.0047,1.3179
+bottled water + yogurt → tropical fruit,bottled water + yogurt,tropical fruit,0.0071,0.3097,2.9518,0.0047,1.2967
+butter + whipped/sour cream → other vegetables,butter + whipped/sour cream,other vegetables,0.0058,0.57,2.9458,0.0038,1.8756
+curd + other vegetables → tropical fruit,curd + other vegetables,tropical fruit,0.0053,0.3077,2.9323,0.0035,1.2929
+curd + other vegetables → root vegetables,curd + other vegetables,root vegetables,0.0055,0.3195,2.9315,0.0036,1.3094
+tropical fruit + whipped/sour cream → other vegetables,tropical fruit + whipped/sour cream,other vegetables,0.0078,0.5662,2.9261,0.0052,1.8591
+chicken + other vegetables → root vegetables,chicken + other vegetables,root vegetables,0.0057,0.3182,2.9191,0.0037,1.3068
+curd + yogurt → tropical fruit,curd + yogurt,tropical fruit,0.0053,0.3059,2.9151,0.0035,1.2895
+other vegetables + root vegetables + whole milk → tropical fruit,other vegetables + root vegetables + whole milk,tropical fruit,0.007,0.3026,2.8841,0.0046,1.2835
+fruit/vegetable juice + other vegetables → root vegetables,fruit/vegetable juice + other vegetables,root vegetables,0.0066,0.314,2.8809,0.0043,1.2989
+cream cheese + whole milk → yogurt,cream cheese + whole milk,yogurt,0.0066,0.4012,2.8762,0.0043,1.4371
+other vegetables + pip fruit → root vegetables,other vegetables + pip fruit,root vegetables,0.0081,0.3113,2.8559,0.0053,1.2937
+newspapers + other vegetables → root vegetables,newspapers + other vegetables,root vegetables,0.006,0.3105,2.8489,0.0039,1.2923
+butter + tropical fruit → other vegetables,butter + tropical fruit,other vegetables,0.0055,0.551,2.8478,0.0036,1.7963
+fruit/vegetable juice + root vegetables → other vegetables,fruit/vegetable juice + root vegetables,other vegetables,0.0066,0.5508,2.8469,0.0043,1.7956
+other vegetables + whole milk → root vegetables,other vegetables + whole milk,root vegetables,0.0232,0.3098,2.8421,0.015,1.2909
+root vegetables + whipped/sour cream + whole milk → other vegetables,root vegetables + whipped/sour cream + whole milk,other vegetables,0.0052,0.5484,2.8341,0.0034,1.7858
+whipped/sour cream + yogurt → root vegetables,whipped/sour cream + yogurt,root vegetables,0.0064,0.3088,2.8333,0.0041,1.2891
+onions + whole milk → other vegetables,onions + whole milk,other vegetables,0.0066,0.5462,2.8229,0.0043,1.7773
+pork + whole milk → root vegetables,pork + whole milk,root vegetables,0.0068,0.3073,2.8197,0.0044,1.2863
+fruit/vegetable juice + other vegetables → yogurt,fruit/vegetable juice + other vegetables,yogurt,0.0082,0.3913,2.805,0.0053,1.4137
+onions → root vegetables,onions,root vegetables,0.0095,0.3049,2.7975,0.0061,1.2819
+frozen vegetables + whole milk → root vegetables,frozen vegetables + whole milk,root vegetables,0.0062,0.3035,2.7843,0.004,1.2792
+root vegetables + whole milk + yogurt → other vegetables,root vegetables + whole milk + yogurt,other vegetables,0.0078,0.5385,2.7829,0.005,1.7474
+fruit/vegetable juice + whole milk + yogurt → other vegetables,fruit/vegetable juice + whole milk + yogurt,other vegetables,0.0051,0.5376,2.7786,0.0033,1.7443
+pastry + root vegetables → other vegetables,pastry + root vegetables,other vegetables,0.0059,0.537,2.7755,0.0038,1.7421
+root vegetables + tropical fruit → yogurt,root vegetables + tropical fruit,yogurt,0.0081,0.3865,2.7704,0.0052,1.4025
+curd + whole milk → yogurt,curd + whole milk,yogurt,0.0101,0.3852,2.7614,0.0064,1.3997
+cream cheese + other vegetables → yogurt,cream cheese + other vegetables,yogurt,0.0053,0.3852,2.7611,0.0034,1.3996
+bottled water + tropical fruit → yogurt,bottled water + tropical fruit,yogurt,0.0071,0.3846,2.7571,0.0045,1.3983
+citrus fruit + whole milk → root vegetables,citrus fruit + whole milk,root vegetables,0.0092,0.3,2.7523,0.0058,1.2729
+margarine + root vegetables → other vegetables,margarine + root vegetables,other vegetables,0.0059,0.5321,2.75,0.0038,1.7237
+pip fruit + whole milk + yogurt → other vegetables,pip fruit + whole milk + yogurt,other vegetables,0.0051,0.5319,2.749,0.0032,1.723
+root vegetables + tropical fruit + yogurt → whole milk,root vegetables + tropical fruit + yogurt,whole milk,0.0057,0.7,2.7396,0.0036,2.4816
+other vegetables + whipped/sour cream + whole milk → yogurt,other vegetables + whipped/sour cream + whole milk,yogurt,0.0056,0.3819,2.7379,0.0035,1.3923
+frozen vegetables + root vegetables → other vegetables,frozen vegetables + root vegetables,other vegetables,0.0061,0.5263,2.7201,0.0039,1.7026
+chicken + root vegetables → other vegetables,chicken + root vegetables,other vegetables,0.0057,0.5234,2.7048,0.0036,1.6921
+citrus fruit + whipped/sour cream → other vegetables,citrus fruit + whipped/sour cream,other vegetables,0.0057,0.5234,2.7048,0.0036,1.6921
+pip fruit + root vegetables → other vegetables,pip fruit + root vegetables,other vegetables,0.0081,0.5229,2.7023,0.0051,1.6904
+newspapers + root vegetables → other vegetables,newspapers + root vegetables,other vegetables,0.006,0.5221,2.6984,0.0038,1.6877
+other vegetables + pip fruit + whole milk → yogurt,other vegetables + pip fruit + whole milk,yogurt,0.0051,0.3759,2.6949,0.0032,1.3789
+root vegetables + whipped/sour cream → yogurt,root vegetables + whipped/sour cream,yogurt,0.0064,0.375,2.6881,0.004,1.3768
+root vegetables + shopping bags → other vegetables,root vegetables + shopping bags,other vegetables,0.0066,0.5159,2.6661,0.0041,1.6659
+pork + root vegetables → other vegetables,pork + root vegetables,other vegetables,0.007,0.5149,2.6612,0.0044,1.6626
+curd + tropical fruit → other vegetables,curd + tropical fruit,other vegetables,0.0053,0.5149,2.6608,0.0033,1.6624
+whipped/sour cream + whole milk + yogurt → other vegetables,whipped/sour cream + whole milk + yogurt,other vegetables,0.0056,0.514,2.6565,0.0035,1.6595
+butter + root vegetables → other vegetables,butter + root vegetables,other vegetables,0.0066,0.5118,2.6451,0.0041,1.652
+other vegetables + pip fruit + root vegetables → whole milk,other vegetables + pip fruit + root vegetables,whole milk,0.0055,0.675,2.6417,0.0034,2.2907
+domestic eggs + root vegetables → other vegetables,domestic eggs + root vegetables,other vegetables,0.0073,0.5106,2.6391,0.0045,1.6481
+domestic eggs + whipped/sour cream → other vegetables,domestic eggs + whipped/sour cream,other vegetables,0.0051,0.5102,2.6368,0.0032,1.6466
+curd + root vegetables → other vegetables,curd + root vegetables,other vegetables,0.0055,0.5047,2.6082,0.0034,1.6282
+tropical fruit + whole milk + yogurt → other vegetables,tropical fruit + whole milk + yogurt,other vegetables,0.0076,0.5034,2.6014,0.0047,1.6239
+rolls/buns + root vegetables → other vegetables,rolls/buns + root vegetables,other vegetables,0.0122,0.5021,2.5949,0.0075,1.6198
+root vegetables + whipped/sour cream → other vegetables,root vegetables + whipped/sour cream,other vegetables,0.0085,0.5,2.5841,0.0052,1.613
+root vegetables + yogurt → other vegetables,root vegetables + yogurt,other vegetables,0.0129,0.5,2.5841,0.0079,1.613
+butter + whipped/sour cream → whole milk,butter + whipped/sour cream,whole milk,0.0067,0.66,2.583,0.0041,2.1897
+tropical fruit + whole milk → yogurt,tropical fruit + whole milk,yogurt,0.0151,0.3582,2.5675,0.0092,1.3407
+pork + rolls/buns → other vegetables,pork + rolls/buns,other vegetables,0.0056,0.4955,2.5608,0.0034,1.5986
+rolls/buns + tropical fruit → yogurt,rolls/buns + tropical fruit,yogurt,0.0087,0.3554,2.5474,0.0053,1.3349
+curd + other vegetables → yogurt,curd + other vegetables,yogurt,0.0061,0.355,2.545,0.0037,1.3342
+fruit/vegetable juice + whole milk → yogurt,fruit/vegetable juice + whole milk,yogurt,0.0095,0.355,2.5445,0.0057,1.334
+pip fruit + whipped/sour cream → whole milk,pip fruit + whipped/sour cream,whole milk,0.006,0.6484,2.5374,0.0036,2.1171
+whipped/sour cream + yogurt → other vegetables,whipped/sour cream + yogurt,other vegetables,0.0102,0.4902,2.5334,0.0062,1.582
+other vegetables + whipped/sour cream → yogurt,other vegetables + whipped/sour cream,yogurt,0.0102,0.3521,2.5241,0.0061,1.3282
+rolls/buns + root vegetables + whole milk → other vegetables,rolls/buns + root vegetables + whole milk,other vegetables,0.0062,0.488,2.5221,0.0037,1.5752
+soft cheese → yogurt,soft cheese,yogurt,0.006,0.3512,2.5175,0.0036,1.3263
+butter + yogurt → whole milk,butter + yogurt,whole milk,0.0094,0.6389,2.5004,0.0056,2.0616
+butter + root vegetables → whole milk,butter + root vegetables,whole milk,0.0082,0.6378,2.4961,0.0049,2.0554
+fruit/vegetable juice + tropical fruit → other vegetables,fruit/vegetable juice + tropical fruit,other vegetables,0.0066,0.4815,2.4884,0.004,1.5554
+root vegetables + sausage → yogurt,root vegetables + sausage,yogurt,0.0052,0.3469,2.487,0.0031,1.3176
+curd + tropical fruit → whole milk,curd + tropical fruit,whole milk,0.0065,0.6337,2.4799,0.0039,2.0322
+chicken + whole milk → other vegetables,chicken + whole milk,other vegetables,0.0084,0.4798,2.4795,0.005,1.5503
+citrus fruit + rolls/buns → yogurt,citrus fruit + rolls/buns,yogurt,0.0058,0.3455,2.4763,0.0035,1.3147
+other vegetables + tropical fruit → yogurt,other vegetables + tropical fruit,yogurt,0.0123,0.3428,2.4571,0.0073,1.3093
+herbs → other vegetables,herbs,other vegetables,0.0077,0.475,2.4549,0.0046,1.5362
+root vegetables + whole milk → other vegetables,root vegetables + whole milk,other vegetables,0.0232,0.474,2.4498,0.0137,1.5333
+other vegetables + pip fruit + yogurt → whole milk,other vegetables + pip fruit + yogurt,whole milk,0.0051,0.625,2.446,0.003,1.9853
+frozen vegetables + whole milk → other vegetables,frozen vegetables + whole milk,other vegetables,0.0097,0.4726,2.4427,0.0057,1.5293
+domestic eggs + pip fruit → whole milk,domestic eggs + pip fruit,whole milk,0.0054,0.6235,2.4403,0.0032,1.9775
+pip fruit + root vegetables → yogurt,pip fruit + root vegetables,yogurt,0.0053,0.3399,2.4363,0.0031,1.3035
+butter + tropical fruit → whole milk,butter + tropical fruit,whole milk,0.0062,0.6224,2.436,0.0037,1.9719
+domestic eggs + margarine → whole milk,domestic eggs + margarine,whole milk,0.0052,0.622,2.4341,0.0031,1.9693
+butter + whole milk → yogurt,butter + whole milk,yogurt,0.0094,0.3395,2.4335,0.0055,1.3028
+butter + domestic eggs → whole milk,butter + domestic eggs,whole milk,0.006,0.6211,2.4306,0.0035,1.9646
+other vegetables + tropical fruit + yogurt → whole milk,other vegetables + tropical fruit + yogurt,whole milk,0.0076,0.6198,2.4258,0.0045,1.9583
+other vegetables + root vegetables + whole milk → yogurt,other vegetables + root vegetables + whole milk,yogurt,0.0078,0.3377,2.4209,0.0046,1.2993
+whipped/sour cream + whole milk → yogurt,whipped/sour cream + whole milk,yogurt,0.0109,0.3375,2.4196,0.0064,1.2989
+fruit/vegetable juice + other vegetables + yogurt → whole milk,fruit/vegetable juice + other vegetables + yogurt,whole milk,0.0051,0.6173,2.4158,0.003,1.9453
+citrus fruit + whole milk → yogurt,citrus fruit + whole milk,yogurt,0.0103,0.3367,2.4134,0.006,1.2972
+other vegetables + rolls/buns + whole milk → yogurt,other vegetables + rolls/buns + whole milk,yogurt,0.006,0.3352,2.403,0.0035,1.2944
+pip fruit + tropical fruit → other vegetables,pip fruit + tropical fruit,other vegetables,0.0095,0.4627,2.3912,0.0055,1.501
+domestic eggs + tropical fruit → whole milk,domestic eggs + tropical fruit,whole milk,0.0069,0.6071,2.3761,0.004,1.8951
+other vegetables + root vegetables + whipped/sour cream → whole milk,other vegetables + root vegetables + whipped/sour cream,whole milk,0.0052,0.6071,2.3761,0.003,1.8951
+other vegetables + root vegetables + yogurt → whole milk,other vegetables + root vegetables + yogurt,whole milk,0.0078,0.6063,2.3728,0.0045,1.891
+onions → other vegetables,onions,other vegetables,0.0142,0.459,2.3723,0.0082,1.4908
+pork + whole milk → other vegetables,pork + whole milk,other vegetables,0.0102,0.4587,2.3707,0.0059,1.49
+rolls/buns + whipped/sour cream → other vegetables,rolls/buns + whipped/sour cream,other vegetables,0.0067,0.4583,2.3687,0.0039,1.4889
+beef + root vegetables → other vegetables,beef + root vegetables,other vegetables,0.0079,0.4561,2.3574,0.0046,1.4829
+bottled water + butter → whole milk,bottled water + butter,whole milk,0.0054,0.6023,2.3571,0.0031,1.8718
+root vegetables + sausage → other vegetables,root vegetables + sausage,other vegetables,0.0068,0.4558,2.3556,0.0039,1.482
+bottled water + other vegetables → yogurt,bottled water + other vegetables,yogurt,0.0081,0.3279,2.3503,0.0047,1.2803
+sliced cheese → yogurt,sliced cheese,yogurt,0.008,0.3278,2.3498,0.0046,1.2801
+whipped/sour cream + whole milk → other vegetables,whipped/sour cream + whole milk,other vegetables,0.0146,0.4543,2.3477,0.0084,1.4778
+citrus fruit + tropical fruit → other vegetables,citrus fruit + tropical fruit,other vegetables,0.009,0.4541,2.3468,0.0052,1.4773
+pip fruit + yogurt → other vegetables,pip fruit + yogurt,other vegetables,0.0081,0.452,2.3359,0.0047,1.4717
+domestic eggs + root vegetables → whole milk,domestic eggs + root vegetables,whole milk,0.0085,0.5957,2.3315,0.0049,1.8416
+oil + whole milk → other vegetables,oil + whole milk,other vegetables,0.0051,0.4505,2.328,0.0029,1.4676
+curd → yogurt,curd,yogurt,0.0173,0.3244,2.3256,0.0099,1.2737
+pip fruit + whole milk → other vegetables,pip fruit + whole milk,other vegetables,0.0135,0.4493,2.3222,0.0077,1.4646
+bottled water + root vegetables → other vegetables,bottled water + root vegetables,other vegetables,0.007,0.4481,2.3156,0.004,1.4612
+curd + rolls/buns → whole milk,curd + rolls/buns,whole milk,0.0059,0.5859,2.2928,0.0033,1.7977
+butter + other vegetables → yogurt,butter + other vegetables,yogurt,0.0064,0.3198,2.2924,0.0036,1.2651
+beef + yogurt → other vegetables,beef + yogurt,other vegetables,0.0052,0.4435,2.292,0.0029,1.4492
+other vegetables + sugar → whole milk,other vegetables + sugar,whole milk,0.0063,0.5849,2.2891,0.0036,1.7935
+root vegetables + soda → other vegetables,root vegetables + soda,other vegetables,0.0082,0.4426,2.2875,0.0046,1.447
+berries → yogurt,berries,yogurt,0.0106,0.318,2.2798,0.0059,1.2618
+curd + yogurt → whole milk,curd + yogurt,whole milk,0.0101,0.5824,2.2791,0.0056,1.7826
+pip fruit + whole milk → yogurt,pip fruit + whole milk,yogurt,0.0096,0.3176,2.2764,0.0054,1.2609
+fruit/vegetable juice + yogurt → other vegetables,fruit/vegetable juice + yogurt,other vegetables,0.0082,0.4402,2.2751,0.0046,1.4408
+soda + tropical fruit → yogurt,soda + tropical fruit,yogurt,0.0066,0.3171,2.2729,0.0037,1.26
+citrus fruit + whipped/sour cream → whole milk,citrus fruit + whipped/sour cream,whole milk,0.0063,0.5794,2.2677,0.0035,1.7702
+citrus fruit + tropical fruit → yogurt,citrus fruit + tropical fruit,yogurt,0.0063,0.3163,2.2675,0.0035,1.2586
+butter + yogurt → other vegetables,butter + yogurt,other vegetables,0.0064,0.4375,2.2611,0.0036,1.4338
+pip fruit + root vegetables → whole milk,pip fruit + root vegetables,whole milk,0.0089,0.5752,2.251,0.005,1.7524
+beef + whole milk → other vegetables,beef + whole milk,other vegetables,0.0093,0.4354,2.2502,0.0051,1.4285
+pip fruit + tropical fruit → yogurt,pip fruit + tropical fruit,yogurt,0.0064,0.3134,2.2468,0.0036,1.2533
+root vegetables → other vegetables,root vegetables,other vegetables,0.0474,0.4347,2.2466,0.0263,1.4267
+curd + other vegetables → whole milk,curd + other vegetables,whole milk,0.0099,0.574,2.2463,0.0055,1.7475
+butter + other vegetables → whole milk,butter + other vegetables,whole milk,0.0115,0.5736,2.2449,0.0064,1.746
+tropical fruit + whipped/sour cream → whole milk,tropical fruit + whipped/sour cream,whole milk,0.0079,0.5735,2.2446,0.0044,1.7457
+cream cheese → yogurt,cream cheese,yogurt,0.0124,0.3128,2.2424,0.0069,1.2522
+domestic eggs + whipped/sour cream → whole milk,domestic eggs + whipped/sour cream,whole milk,0.0057,0.5714,2.2364,0.0031,1.7371
+other vegetables + root vegetables + tropical fruit → whole milk,other vegetables + root vegetables + tropical fruit,whole milk,0.007,0.5702,2.2318,0.0039,1.7324
+other vegetables + pip fruit → yogurt,other vegetables + pip fruit,yogurt,0.0081,0.3113,2.2314,0.0045,1.2494
+curd + root vegetables → whole milk,curd + root vegetables,whole milk,0.0062,0.5701,2.2311,0.0034,1.7317
+root vegetables + tropical fruit → whole milk,root vegetables + tropical fruit,whole milk,0.012,0.57,2.231,0.0066,1.7316
+sausage + tropical fruit → other vegetables,sausage + tropical fruit,other vegetables,0.006,0.4307,2.2257,0.0033,1.4166
+napkins + whole milk → yogurt,napkins + whole milk,yogurt,0.0061,0.3093,2.217,0.0033,1.2458
+hamburger meat + whole milk → other vegetables,hamburger meat + whole milk,other vegetables,0.0063,0.4276,2.2098,0.0035,1.409
+citrus fruit + whole milk → other vegetables,citrus fruit + whole milk,other vegetables,0.013,0.4267,2.2051,0.0071,1.4067
+citrus fruit + pip fruit → other vegetables,citrus fruit + pip fruit,other vegetables,0.0059,0.4265,2.2041,0.0032,1.4062
+curd + whipped/sour cream → whole milk,curd + whipped/sour cream,whole milk,0.0059,0.5631,2.2038,0.0032,1.704
+root vegetables + yogurt → whole milk,root vegetables + yogurt,whole milk,0.0145,0.563,2.2034,0.0079,1.7036
+cream cheese + yogurt → other vegetables,cream cheese + yogurt,other vegetables,0.0053,0.4262,2.2028,0.0029,1.4056
+frozen vegetables + yogurt → other vegetables,frozen vegetables + yogurt,other vegetables,0.0053,0.4262,2.2028,0.0029,1.4056
+sausage + whipped/sour cream → whole milk,sausage + whipped/sour cream,whole milk,0.0051,0.5618,2.1987,0.0028,1.699
+beef + rolls/buns → other vegetables,beef + rolls/buns,other vegetables,0.0058,0.4254,2.1984,0.0032,1.4035
+bottled beer + yogurt → whole milk,bottled beer + yogurt,whole milk,0.0052,0.5604,2.1934,0.0028,1.6937
+butter + rolls/buns → other vegetables,butter + rolls/buns,other vegetables,0.0057,0.4242,2.1926,0.0031,1.4008
+brown bread + root vegetables → whole milk,brown bread + root vegetables,whole milk,0.0057,0.56,2.1916,0.0031,1.692
+bottled water + sausage → other vegetables,bottled water + sausage,other vegetables,0.0051,0.4237,2.1899,0.0028,1.3995
+butter milk → yogurt,butter milk,yogurt,0.0085,0.3055,2.1896,0.0046,1.2389
+citrus fruit + other vegetables + root vegetables → whole milk,citrus fruit + other vegetables + root vegetables,whole milk,0.0058,0.5588,2.187,0.0031,1.6875
+long life bakery product + whole milk → other vegetables,long life bakery product + whole milk,other vegetables,0.0057,0.4211,2.1761,0.0031,1.3931
+butter + citrus fruit → whole milk,butter + citrus fruit,whole milk,0.0051,0.5556,2.1742,0.0027,1.6751
+tropical fruit + yogurt → other vegetables,tropical fruit + yogurt,other vegetables,0.0123,0.4201,2.1713,0.0066,1.3909
+frankfurter + yogurt → whole milk,frankfurter + yogurt,whole milk,0.0062,0.5545,2.1703,0.0033,1.6713
+root vegetables + whipped/sour cream → whole milk,root vegetables + whipped/sour cream,whole milk,0.0095,0.5536,2.1665,0.0051,1.6676
+sugar + whole milk → other vegetables,sugar + whole milk,other vegetables,0.0063,0.4189,2.165,0.0034,1.3879
+frankfurter + whole milk → yogurt,frankfurter + whole milk,yogurt,0.0062,0.302,2.1647,0.0033,1.2328
+other vegetables + sausage → yogurt,other vegetables + sausage,yogurt,0.0081,0.3019,2.164,0.0044,1.2326
+domestic eggs + other vegetables → whole milk,domestic eggs + other vegetables,whole milk,0.0123,0.5525,2.1623,0.0066,1.6637
+sausage + soda → rolls/buns,sausage + soda,rolls/buns,0.0097,0.3975,2.161,0.0052,1.3544
+chicken + root vegetables → whole milk,chicken + root vegetables,whole milk,0.006,0.5514,2.158,0.0032,1.6596
+chicken → other vegetables,chicken,other vegetables,0.0179,0.4171,2.1554,0.0096,1.3835
+butter + whole milk → other vegetables,butter + whole milk,other vegetables,0.0115,0.417,2.155,0.0062,1.3833
+soft cheese → other vegetables,soft cheese,other vegetables,0.0071,0.4167,2.1534,0.0038,1.3826
+other vegetables + whipped/sour cream + yogurt → whole milk,other vegetables + whipped/sour cream + yogurt,whole milk,0.0056,0.55,2.1525,0.003,1.6544
+pork + rolls/buns → whole milk,pork + rolls/buns,whole milk,0.0062,0.5495,2.1507,0.0033,1.6528
+hamburger meat → other vegetables,hamburger meat,other vegetables,0.0138,0.4159,2.1494,0.0074,1.3808
+citrus fruit + domestic eggs → whole milk,citrus fruit + domestic eggs,whole milk,0.0057,0.549,2.1487,0.003,1.6508
+frankfurter + tropical fruit → whole milk,frankfurter + tropical fruit,whole milk,0.0052,0.5484,2.1462,0.0028,1.6485
+sausage + yogurt → other vegetables,sausage + yogurt,other vegetables,0.0081,0.4145,2.1422,0.0043,1.3775
+chicken + rolls/buns → whole milk,chicken + rolls/buns,whole milk,0.0053,0.5474,2.1422,0.0028,1.6448
+baking powder → other vegetables,baking powder,other vegetables,0.0073,0.4138,2.1385,0.0039,1.3758
+frozen vegetables + other vegetables → whole milk,frozen vegetables + other vegetables,whole milk,0.0097,0.5429,2.1246,0.0051,1.6286
+hygiene articles + other vegetables → whole milk,hygiene articles + other vegetables,whole milk,0.0052,0.5426,2.1234,0.0027,1.6275
+fruit/vegetable juice + root vegetables → whole milk,fruit/vegetable juice + root vegetables,whole milk,0.0065,0.5424,2.1227,0.0034,1.6268
+domestic eggs + whole milk → other vegetables,domestic eggs + whole milk,other vegetables,0.0123,0.4102,2.1198,0.0065,1.3674
+domestic eggs + soda → other vegetables,domestic eggs + soda,other vegetables,0.0051,0.4098,2.1181,0.0027,1.3666
+domestic eggs + yogurt → whole milk,domestic eggs + yogurt,whole milk,0.0077,0.539,2.1095,0.0041,1.615
+cream cheese + whole milk → other vegetables,cream cheese + whole milk,other vegetables,0.0067,0.4074,2.1055,0.0035,1.361
+margarine + rolls/buns → whole milk,margarine + rolls/buns,whole milk,0.0079,0.5379,2.1053,0.0042,1.6112
+frozen vegetables + root vegetables → whole milk,frozen vegetables + root vegetables,whole milk,0.0062,0.5351,2.0941,0.0032,1.6013
+rolls/buns + whipped/sour cream → whole milk,rolls/buns + whipped/sour cream,whole milk,0.0078,0.5347,2.0927,0.0041,1.6001
+hygiene articles + whole milk → other vegetables,hygiene articles + whole milk,other vegetables,0.0052,0.4048,2.0919,0.0027,1.3549
+grapes → other vegetables,grapes,other vegetables,0.009,0.4045,2.0908,0.0047,1.3544
+domestic eggs + yogurt → other vegetables,domestic eggs + yogurt,other vegetables,0.0058,0.4043,2.0893,0.003,1.3538
+bottled water + fruit/vegetable juice → soda,bottled water + fruit/vegetable juice,soda,0.0052,0.3643,2.0891,0.0027,1.2987
+brown bread + tropical fruit → whole milk,brown bread + tropical fruit,whole milk,0.0057,0.5333,2.0873,0.003,1.5953
+long life bakery product + other vegetables → whole milk,long life bakery product + other vegetables,whole milk,0.0057,0.5333,2.0873,0.003,1.5953
+tropical fruit + whole milk → other vegetables,tropical fruit + whole milk,other vegetables,0.0171,0.4038,2.0871,0.0089,1.3529
+sausage + shopping bags → soda,sausage + shopping bags,soda,0.0057,0.3636,2.0853,0.003,1.2974
+cream cheese + yogurt → whole milk,cream cheese + yogurt,whole milk,0.0066,0.5328,2.0851,0.0034,1.5935
+sausage + shopping bags → rolls/buns,sausage + shopping bags,rolls/buns,0.006,0.3831,2.0829,0.0031,1.3229
+whipped/sour cream → other vegetables,whipped/sour cream,other vegetables,0.0289,0.4028,2.0819,0.015,1.3506
+pip fruit + yogurt → whole milk,pip fruit + yogurt,whole milk,0.0096,0.5311,2.0784,0.005,1.5876
+margarine + yogurt → other vegetables,margarine + yogurt,other vegetables,0.0057,0.4,2.0673,0.0029,1.3442
+whole milk + yogurt → other vegetables,whole milk + yogurt,other vegetables,0.0223,0.3975,2.0541,0.0114,1.3385
+whipped/sour cream + yogurt → whole milk,whipped/sour cream + yogurt,whole milk,0.0109,0.5245,2.0527,0.0056,1.5657
+rolls/buns + root vegetables → whole milk,rolls/buns + root vegetables,whole milk,0.0127,0.523,2.0469,0.0065,1.5608
+baking powder → whole milk,baking powder,whole milk,0.0093,0.523,2.0468,0.0047,1.5607
+other vegetables + rolls/buns + yogurt → whole milk,other vegetables + rolls/buns + yogurt,whole milk,0.006,0.5221,2.0434,0.0031,1.5579
+beef + yogurt → whole milk,beef + yogurt,whole milk,0.0061,0.5217,2.0419,0.0031,1.5566
+coffee + yogurt → whole milk,coffee + yogurt,whole milk,0.0051,0.5208,2.0384,0.0026,1.5537
+fruit/vegetable juice + whole milk → other vegetables,fruit/vegetable juice + whole milk,other vegetables,0.0105,0.3931,2.0318,0.0053,1.329
+pip fruit + sausage → whole milk,pip fruit + sausage,whole milk,0.0056,0.5189,2.0307,0.0028,1.5474
+pastry + root vegetables → whole milk,pastry + root vegetables,whole milk,0.0057,0.5185,2.0293,0.0029,1.5462
+sausage + tropical fruit → whole milk,sausage + tropical fruit,whole milk,0.0072,0.5182,2.0282,0.0037,1.5454
+other vegetables + pip fruit → whole milk,other vegetables + pip fruit,whole milk,0.0135,0.5175,2.0254,0.0068,1.543
+tropical fruit + yogurt → whole milk,tropical fruit + yogurt,whole milk,0.0151,0.5174,2.0248,0.0077,1.5425
+citrus fruit + root vegetables → whole milk,citrus fruit + root vegetables,whole milk,0.0092,0.5172,2.0243,0.0046,1.5421
+pastry + yogurt → whole milk,pastry + yogurt,whole milk,0.0092,0.5172,2.0243,0.0046,1.5421
+root vegetables + sausage → whole milk,root vegetables + sausage,whole milk,0.0077,0.517,2.0234,0.0039,1.5414
+other vegetables + yogurt → whole milk,other vegetables + yogurt,whole milk,0.0223,0.5129,2.0072,0.0112,1.5283
+oil + other vegetables → whole milk,oil + other vegetables,whole milk,0.0051,0.5102,1.9968,0.0025,1.52
+hard cheese → other vegetables,hard cheese,other vegetables,0.0095,0.3859,1.9944,0.0047,1.3133
+meat → other vegetables,meat,other vegetables,0.01,0.3858,1.994,0.005,1.3132
+rolls/buns + whole milk + yogurt → other vegetables,rolls/buns + whole milk + yogurt,other vegetables,0.006,0.3856,1.9929,0.003,1.3127
+other vegetables + rolls/buns + root vegetables → whole milk,other vegetables + rolls/buns + root vegetables,whole milk,0.0062,0.5083,1.9894,0.0031,1.5142
+pastry + tropical fruit → other vegetables,pastry + tropical fruit,other vegetables,0.0051,0.3846,1.9878,0.0025,1.3106
+pastry + tropical fruit → whole milk,pastry + tropical fruit,whole milk,0.0067,0.5077,1.9869,0.0033,1.5122
+other vegetables + whipped/sour cream → whole milk,other vegetables + whipped/sour cream,whole milk,0.0146,0.507,1.9844,0.0073,1.5102
+fruit/vegetable juice + yogurt → whole milk,fruit/vegetable juice + yogurt,whole milk,0.0095,0.5054,1.9781,0.0047,1.5053
+margarine + whole milk → other vegetables,margarine + whole milk,other vegetables,0.0093,0.3824,1.9761,0.0046,1.3058
+newspapers + root vegetables → whole milk,newspapers + root vegetables,whole milk,0.0058,0.5044,1.9741,0.0029,1.5023
+beef + rolls/buns → whole milk,beef + rolls/buns,whole milk,0.0068,0.5,1.9568,0.0033,1.489
+brown bread + other vegetables → whole milk,brown bread + other vegetables,whole milk,0.0094,0.5,1.9568,0.0046,1.489
+frankfurter + root vegetables → whole milk,frankfurter + root vegetables,whole milk,0.0051,0.5,1.9568,0.0025,1.489
+frozen vegetables + rolls/buns → whole milk,frozen vegetables + rolls/buns,whole milk,0.0051,0.5,1.9568,0.0025,1.489
+pork + root vegetables → whole milk,pork + root vegetables,whole milk,0.0068,0.5,1.9568,0.0033,1.489
+curd + whole milk → other vegetables,curd + whole milk,other vegetables,0.0099,0.3774,1.9506,0.0048,1.2955
+fruit/vegetable juice + other vegetables → whole milk,fruit/vegetable juice + other vegetables,whole milk,0.0105,0.4976,1.9474,0.0051,1.4818
+domestic eggs + rolls/buns → other vegetables,domestic eggs + rolls/buns,other vegetables,0.0059,0.3766,1.9464,0.0029,1.2938
+butter → whole milk,butter,whole milk,0.0276,0.4972,1.9461,0.0134,1.4808
+beef → other vegetables,beef,other vegetables,0.0197,0.376,1.9431,0.0096,1.2924
+bottled water + citrus fruit → other vegetables,bottled water + citrus fruit,other vegetables,0.0051,0.3759,1.9429,0.0025,1.2924
+pork → other vegetables,pork,other vegetables,0.0217,0.3757,1.9415,0.0105,1.2918
+napkins + yogurt → whole milk,napkins + yogurt,whole milk,0.0061,0.4959,1.9407,0.003,1.4768
+pastry + yogurt → other vegetables,pastry + yogurt,other vegetables,0.0066,0.3736,1.9306,0.0032,1.2875
+margarine + yogurt → whole milk,margarine + yogurt,whole milk,0.007,0.4929,1.9289,0.0034,1.468
+bottled beer + whole milk → other vegetables,bottled beer + whole milk,other vegetables,0.0076,0.3731,1.9284,0.0037,1.2866
+butter + rolls/buns → whole milk,butter + rolls/buns,whole milk,0.0066,0.4924,1.9272,0.0032,1.4667
+frozen vegetables + yogurt → whole milk,frozen vegetables + yogurt,whole milk,0.0061,0.4918,1.9247,0.0029,1.465
+curd → whole milk,curd,whole milk,0.0261,0.4905,1.9195,0.0125,1.4611
+frankfurter + whole milk → other vegetables,frankfurter + whole milk,other vegetables,0.0076,0.3713,1.9189,0.0037,1.2828
+brown bread + whole milk → other vegetables,brown bread + whole milk,other vegetables,0.0094,0.371,1.9172,0.0045,1.2821
+butter milk → other vegetables,butter milk,other vegetables,0.0104,0.3709,1.9169,0.005,1.282
+brown bread + yogurt → whole milk,brown bread + yogurt,whole milk,0.0071,0.4895,1.9158,0.0034,1.4584
+other vegetables + root vegetables → whole milk,other vegetables + root vegetables,whole milk,0.0232,0.4893,1.9148,0.0111,1.4577
+cream cheese + other vegetables → whole milk,cream cheese + other vegetables,whole milk,0.0067,0.4889,1.9133,0.0032,1.4566
+frozen vegetables → other vegetables,frozen vegetables,other vegetables,0.0178,0.37,1.9121,0.0085,1.2801
+sliced cheese → other vegetables,sliced cheese,other vegetables,0.009,0.3693,1.9086,0.0043,1.2787
+flour → whole milk,flour,whole milk,0.0084,0.4854,1.8996,0.004,1.4467
+pip fruit + rolls/buns → other vegetables,pip fruit + rolls/buns,other vegetables,0.0051,0.365,1.8862,0.0024,1.27
+newspapers + yogurt → other vegetables,newspapers + yogurt,other vegetables,0.0056,0.3642,1.8824,0.0026,1.2686
+flour → other vegetables,flour,other vegetables,0.0063,0.3626,1.8738,0.0029,1.2653
+butter → other vegetables,butter,other vegetables,0.02,0.3615,1.8681,0.0093,1.2631
+coffee + other vegetables → whole milk,coffee + other vegetables,whole milk,0.0064,0.4773,1.8679,0.003,1.4242
+pastry + pip fruit → whole milk,pastry + pip fruit,whole milk,0.0051,0.4762,1.8636,0.0024,1.4213
+other vegetables + tropical fruit → whole milk,other vegetables + tropical fruit,whole milk,0.0171,0.4759,1.8626,0.0079,1.4206
+herbs → whole milk,herbs,whole milk,0.0077,0.475,1.859,0.0036,1.4181
+citrus fruit + yogurt → whole milk,citrus fruit + yogurt,whole milk,0.0103,0.4742,1.8558,0.0047,1.4158
+soda + whipped/sour cream → whole milk,soda + whipped/sour cream,whole milk,0.0055,0.4737,1.8538,0.0025,1.4145
+bottled water + yogurt → soda,bottled water + yogurt,soda,0.0074,0.323,1.8524,0.0034,1.2195
+rolls/buns + shopping bags → soda,rolls/buns + shopping bags,soda,0.0063,0.3229,1.8518,0.0029,1.2194
+domestic eggs → whole milk,domestic eggs,whole milk,0.03,0.4728,1.8502,0.0138,1.412
+pickled vegetables → other vegetables,pickled vegetables,other vegetables,0.0064,0.358,1.85,0.0029,1.2562
+bottled beer + bottled water → soda,bottled beer + bottled water,soda,0.0051,0.3226,1.8499,0.0023,1.2188
+citrus fruit + rolls/buns → other vegetables,citrus fruit + rolls/buns,other vegetables,0.006,0.3576,1.848,0.0028,1.2554
+napkins + other vegetables → whole milk,napkins + other vegetables,whole milk,0.0068,0.4718,1.8466,0.0031,1.4096
+bottled beer + other vegetables → whole milk,bottled beer + other vegetables,whole milk,0.0076,0.4717,1.8461,0.0035,1.4092
+frankfurter + other vegetables → rolls/buns,frankfurter + other vegetables,rolls/buns,0.0056,0.3395,1.8458,0.0026,1.2355
+chicken + other vegetables → whole milk,chicken + other vegetables,whole milk,0.0084,0.4716,1.8456,0.0039,1.4089
+brown bread + yogurt → other vegetables,brown bread + yogurt,other vegetables,0.0052,0.3566,1.8432,0.0024,1.2536
+other vegetables + pork → whole milk,other vegetables + pork,whole milk,0.0102,0.4695,1.8374,0.0046,1.4033
+beef + other vegetables → whole milk,beef + other vegetables,whole milk,0.0093,0.4691,1.8358,0.0042,1.4022
+margarine + other vegetables → whole milk,margarine + other vegetables,whole milk,0.0093,0.4691,1.8358,0.0042,1.4022
+oil → other vegetables,oil,other vegetables,0.01,0.3551,1.8351,0.0045,1.2505
+other vegetables + pastry → whole milk,other vegetables + pastry,whole milk,0.0106,0.4685,1.8334,0.0048,1.4006
+bottled water + root vegetables → whole milk,bottled water + root vegetables,whole milk,0.0073,0.4675,1.8298,0.0033,1.3982
+processed cheese → soda,processed cheese,soda,0.0053,0.319,1.8295,0.0024,1.2124
+bottled water + yogurt → other vegetables,bottled water + yogurt,other vegetables,0.0081,0.354,1.8294,0.0037,1.2484
+shopping bags + yogurt → other vegetables,shopping bags + yogurt,other vegetables,0.0054,0.3533,1.8261,0.0024,1.2472
+curd + yogurt → other vegetables,curd + yogurt,other vegetables,0.0061,0.3529,1.8241,0.0028,1.2464
+detergent → whole milk,detergent,whole milk,0.0089,0.4656,1.8222,0.004,1.3931
+citrus fruit + yogurt → other vegetables,citrus fruit + yogurt,other vegetables,0.0076,0.3521,1.8198,0.0034,1.2448
+margarine + rolls/buns → other vegetables,margarine + rolls/buns,other vegetables,0.0052,0.3517,1.8178,0.0023,1.2441
+onions + other vegetables → whole milk,onions + other vegetables,whole milk,0.0066,0.4643,1.8171,0.003,1.3897
+ham → other vegetables,ham,other vegetables,0.0092,0.3516,1.8169,0.0041,1.2438
+domestic eggs → other vegetables,domestic eggs,other vegetables,0.0223,0.351,1.8138,0.01,1.2426
+frankfurter + other vegetables → whole milk,frankfurter + other vegetables,whole milk,0.0076,0.463,1.8119,0.0034,1.3863
+rolls/buns + sausage → soda,rolls/buns + sausage,soda,0.0097,0.3156,1.81,0.0043,1.2064
+beef + root vegetables → whole milk,beef + root vegetables,whole milk,0.008,0.462,1.8081,0.0036,1.3838
+citrus fruit → other vegetables,citrus fruit,other vegetables,0.0289,0.3489,1.8031,0.0129,1.2387
+newspapers + yogurt → rolls/buns,newspapers + yogurt,rolls/buns,0.0051,0.3311,1.8002,0.0023,1.2201
+soda + whole milk → other vegetables,soda + whole milk,other vegetables,0.0139,0.3477,1.797,0.0062,1.2364
+soda + tropical fruit → other vegetables,soda + tropical fruit,other vegetables,0.0072,0.3463,1.7899,0.0032,1.2338
+cream cheese → other vegetables,cream cheese,other vegetables,0.0137,0.3462,1.789,0.0061,1.2335
+pip fruit → other vegetables,pip fruit,other vegetables,0.0261,0.3454,1.7852,0.0115,1.2321
+other vegetables + sausage → rolls/buns,other vegetables + sausage,rolls/buns,0.0088,0.3283,1.7849,0.0039,1.2149
+napkins + whole milk → other vegetables,napkins + whole milk,other vegetables,0.0068,0.3454,1.7849,0.003,1.232
+white bread + whole milk → other vegetables,white bread + whole milk,other vegetables,0.0059,0.3452,1.7842,0.0026,1.2318
+hamburger meat + other vegetables → whole milk,hamburger meat + other vegetables,whole milk,0.0063,0.4559,1.7842,0.0028,1.3682
+pastry + sausage → whole milk,pastry + sausage,whole milk,0.0057,0.4553,1.7818,0.0025,1.3667
+margarine + whole milk → rolls/buns,margarine + whole milk,rolls/buns,0.0079,0.3277,1.7818,0.0035,1.2139
+pastry + yogurt → rolls/buns,pastry + yogurt,rolls/buns,0.0058,0.3276,1.781,0.0025,1.2136
+sausage + shopping bags → other vegetables,sausage + shopping bags,other vegetables,0.0054,0.3442,1.7787,0.0024,1.2297
+citrus fruit + tropical fruit → whole milk,citrus fruit + tropical fruit,whole milk,0.009,0.4541,1.7771,0.004,1.3637
+frankfurter → rolls/buns,frankfurter,rolls/buns,0.0192,0.3259,1.7716,0.0084,1.2105
+rolls/buns + yogurt → whole milk,rolls/buns + yogurt,whole milk,0.0156,0.4527,1.7716,0.0068,1.3602
+sausage → rolls/buns,sausage,rolls/buns,0.0306,0.3258,1.771,0.0133,1.2103
+napkins + rolls/buns → whole milk,napkins + rolls/buns,whole milk,0.0053,0.4522,1.7696,0.0023,1.359
+coffee + whole milk → other vegetables,coffee + whole milk,other vegetables,0.0064,0.3424,1.7695,0.0028,1.2264
+tropical fruit → other vegetables,tropical fruit,other vegetables,0.0359,0.3421,1.7678,0.0156,1.2258
+citrus fruit + other vegetables → whole milk,citrus fruit + other vegetables,whole milk,0.013,0.4507,1.7639,0.0056,1.3553
+dishes → other vegetables,dishes,other vegetables,0.006,0.341,1.7626,0.0026,1.2239
+whipped/sour cream → whole milk,whipped/sour cream,whole milk,0.0322,0.4496,1.7598,0.0139,1.3527
+sausage + whole milk → other vegetables,sausage + whole milk,other vegetables,0.0102,0.3401,1.7579,0.0044,1.2222
+root vegetables → whole milk,root vegetables,whole milk,0.0489,0.4487,1.756,0.0211,1.3504
+chocolate + whole milk → soda,chocolate + whole milk,soda,0.0051,0.3049,1.7484,0.0022,1.1877
+rolls/buns + tropical fruit → whole milk,rolls/buns + tropical fruit,whole milk,0.011,0.4463,1.7466,0.0047,1.3445
+canned fish → other vegetables,canned fish,other vegetables,0.0051,0.3378,1.746,0.0022,1.218
+sausage + yogurt → whole milk,sausage + yogurt,whole milk,0.0087,0.4456,1.7439,0.0037,1.3429
+beef + whole milk → rolls/buns,beef + whole milk,rolls/buns,0.0068,0.3206,1.7429,0.0029,1.2011
+pip fruit + rolls/buns → whole milk,pip fruit + rolls/buns,whole milk,0.0062,0.4453,1.7426,0.0026,1.342
+margarine → other vegetables,margarine,other vegetables,0.0197,0.3368,1.7407,0.0084,1.2161
+sugar → whole milk,sugar,whole milk,0.015,0.4444,1.7394,0.0064,1.3401
+hamburger meat → whole milk,hamburger meat,whole milk,0.0147,0.4434,1.7354,0.0062,1.3376
+bottled water + tropical fruit → other vegetables,bottled water + tropical fruit,other vegetables,0.0062,0.3352,1.7322,0.0026,1.2131
+rolls/buns + yogurt → other vegetables,rolls/buns + yogurt,other vegetables,0.0115,0.3343,1.7278,0.0048,1.2116
+ham → whole milk,ham,whole milk,0.0115,0.4414,1.7275,0.0048,1.3328
+soft cheese → whole milk,soft cheese,whole milk,0.0075,0.4405,1.7239,0.0032,1.3306
+detergent → other vegetables,detergent,other vegetables,0.0064,0.3333,1.7227,0.0027,1.2098
+sliced cheese → whole milk,sliced cheese,whole milk,0.0108,0.4398,1.7214,0.0045,1.329
+soda + yogurt → rolls/buns,soda + yogurt,rolls/buns,0.0086,0.316,1.7179,0.0036,1.1931
+soft cheese → rolls/buns,soft cheese,rolls/buns,0.0054,0.3155,1.7152,0.0022,1.1922
+processed cheese → other vegetables,processed cheese,other vegetables,0.0055,0.3313,1.7121,0.0023,1.2061
+root vegetables + soda → whole milk,root vegetables + soda,whole milk,0.0081,0.4372,1.7109,0.0034,1.3227
+fruit/vegetable juice + tropical fruit → whole milk,fruit/vegetable juice + tropical fruit,whole milk,0.006,0.437,1.7104,0.0025,1.3224
+bottled water + citrus fruit → whole milk,bottled water + citrus fruit,whole milk,0.0059,0.4361,1.7067,0.0024,1.3202
+chocolate + whole milk → other vegetables,chocolate + whole milk,other vegetables,0.0055,0.3293,1.7017,0.0023,1.2024
+sausage + whole milk → rolls/buns,sausage + whole milk,rolls/buns,0.0094,0.3129,1.7013,0.0039,1.1877
+bottled water + other vegetables → whole milk,bottled water + other vegetables,whole milk,0.0108,0.4344,1.7002,0.0044,1.3163
+bottled water + tropical fruit → whole milk,bottled water + tropical fruit,whole milk,0.008,0.4341,1.6988,0.0033,1.3155
+sliced cheese → rolls/buns,sliced cheese,rolls/buns,0.0076,0.3112,1.6919,0.0031,1.1848
+mustard → whole milk,mustard,whole milk,0.0052,0.4322,1.6915,0.0021,1.3112
+chocolate + other vegetables → whole milk,chocolate + other vegetables,whole milk,0.0055,0.432,1.6907,0.0022,1.3107
+newspapers + other vegetables → whole milk,newspapers + other vegetables,whole milk,0.0083,0.4316,1.689,0.0034,1.3097
+newspapers + tropical fruit → whole milk,newspapers + tropical fruit,whole milk,0.0051,0.431,1.6869,0.0021,1.3085
+white bread → other vegetables,white bread,other vegetables,0.0137,0.3261,1.6853,0.0056,1.1968
+newspapers + yogurt → whole milk,newspapers + yogurt,whole milk,0.0066,0.4305,1.6847,0.0027,1.3072
+citrus fruit + rolls/buns → whole milk,citrus fruit + rolls/buns,whole milk,0.0072,0.4303,1.6841,0.0029,1.3068
+bottled water + yogurt → rolls/buns,bottled water + yogurt,rolls/buns,0.0071,0.3097,1.6839,0.0029,1.1822
+other vegetables + white bread → whole milk,other vegetables + white bread,whole milk,0.0059,0.4296,1.6814,0.0024,1.3053
+curd → other vegetables,curd,other vegetables,0.0172,0.3225,1.6668,0.0069,1.1905
+other vegetables + soda → whole milk,other vegetables + soda,whole milk,0.0139,0.4255,1.6651,0.0056,1.2958
+frozen vegetables → whole milk,frozen vegetables,whole milk,0.0204,0.4249,1.6631,0.0081,1.2946
+sausage + yogurt → rolls/buns,sausage + yogurt,rolls/buns,0.006,0.3057,1.662,0.0024,1.1754
+processed cheese → whole milk,processed cheese,whole milk,0.007,0.4233,1.6567,0.0028,1.291
+cake bar → whole milk,cake bar,whole milk,0.0056,0.4231,1.6558,0.0022,1.2904
+domestic eggs + rolls/buns → whole milk,domestic eggs + rolls/buns,whole milk,0.0066,0.4221,1.6519,0.0026,1.2882
+sugar → other vegetables,sugar,other vegetables,0.0108,0.3183,1.6451,0.0042,1.1831
+bottled water + yogurt → whole milk,bottled water + yogurt,whole milk,0.0097,0.4204,1.6451,0.0038,1.2844
+rolls/buns + tropical fruit → other vegetables,rolls/buns + tropical fruit,other vegetables,0.0078,0.3182,1.6444,0.0031,1.1829
+other vegetables + rolls/buns → whole milk,other vegetables + rolls/buns,whole milk,0.0179,0.42,1.6439,0.007,1.2837
+pastry + whole milk → other vegetables,pastry + whole milk,other vegetables,0.0106,0.318,1.6437,0.0041,1.1826
+brown bread + rolls/buns → whole milk,brown bread + rolls/buns,whole milk,0.0053,0.4194,1.6412,0.0021,1.2822
+other vegetables + soda → rolls/buns,other vegetables + soda,rolls/buns,0.0099,0.3012,1.6378,0.0038,1.1679
+domestic eggs + soda → whole milk,domestic eggs + soda,whole milk,0.0052,0.418,1.636,0.002,1.2793
+chicken + whole milk → rolls/buns,chicken + whole milk,rolls/buns,0.0053,0.3006,1.6342,0.0021,1.1668
+rolls/buns + whole milk → other vegetables,rolls/buns + whole milk,other vegetables,0.0179,0.316,1.633,0.0069,1.1791
+cream cheese → whole milk,cream cheese,whole milk,0.0165,0.4154,1.6257,0.0063,1.2735
+butter milk → whole milk,butter milk,whole milk,0.0116,0.4145,1.6224,0.0044,1.2716
+bottled water + whole milk → other vegetables,bottled water + whole milk,other vegetables,0.0108,0.3136,1.6208,0.0041,1.175
+margarine → whole milk,margarine,whole milk,0.0242,0.4132,1.6171,0.0092,1.2687
+pip fruit + tropical fruit → whole milk,pip fruit + tropical fruit,whole milk,0.0084,0.4129,1.6161,0.0032,1.2681
+root vegetables + shopping bags → whole milk,root vegetables + shopping bags,whole milk,0.0053,0.4127,1.6152,0.002,1.2676
+dessert → other vegetables,dessert,other vegetables,0.0116,0.3123,1.6142,0.0044,1.1728
+yogurt → other vegetables,yogurt,other vegetables,0.0434,0.3112,1.6085,0.0164,1.1709
+shopping bags + whole milk → other vegetables,shopping bags + whole milk,other vegetables,0.0076,0.3112,1.6083,0.0029,1.1709
+hard cheese → whole milk,hard cheese,whole milk,0.0101,0.4108,1.6077,0.0038,1.2635
+chicken → whole milk,chicken,whole milk,0.0176,0.41,1.6044,0.0066,1.2617
+berries → other vegetables,berries,other vegetables,0.0103,0.3089,1.5963,0.0038,1.1669
+pastry + rolls/buns → whole milk,pastry + rolls/buns,whole milk,0.0085,0.4078,1.5959,0.0032,1.2571
+bottled water + fruit/vegetable juice → whole milk,bottled water + fruit/vegetable juice,whole milk,0.0058,0.4071,1.5934,0.0022,1.2558
+white bread → whole milk,white bread,whole milk,0.0171,0.4058,1.5881,0.0063,1.2529
+pasta → whole milk,pasta,whole milk,0.0061,0.4054,1.5866,0.0023,1.2521
+beef → whole milk,beef,whole milk,0.0213,0.405,1.5852,0.0078,1.2513
+brown bread + soda → whole milk,brown bread + soda,whole milk,0.0051,0.4032,1.5781,0.0019,1.2475
+tropical fruit → whole milk,tropical fruit,whole milk,0.0423,0.4031,1.5776,0.0155,1.2473
+newspapers + whole milk → other vegetables,newspapers + whole milk,other vegetables,0.0083,0.3048,1.5754,0.003,1.1602
+soda + yogurt → other vegetables,soda + yogurt,other vegetables,0.0083,0.3048,1.5754,0.003,1.1602
+semi-finished bread → whole milk,semi-finished bread,whole milk,0.0071,0.4023,1.5745,0.0026,1.2456
+oil → whole milk,oil,whole milk,0.0113,0.4022,1.574,0.0041,1.2453
+yogurt → whole milk,yogurt,whole milk,0.056,0.4016,1.5717,0.0204,1.2441
+pot plants → whole milk,pot plants,whole milk,0.0069,0.4,1.5655,0.0025,1.2408
+bottled water + rolls/buns → other vegetables,bottled water + rolls/buns,other vegetables,0.0073,0.3025,1.5635,0.0026,1.1563
+pip fruit → whole milk,pip fruit,whole milk,0.0301,0.3978,1.557,0.0108,1.2364
+pickled vegetables → whole milk,pickled vegetables,whole milk,0.0071,0.3977,1.5566,0.0025,1.2361
+bottled beer + rolls/buns → whole milk,bottled beer + rolls/buns,whole milk,0.0054,0.3955,1.5479,0.0019,1.2316
+pastry + soda → whole milk,pastry + soda,whole milk,0.0082,0.3913,1.5314,0.0029,1.2231
+onions → whole milk,onions,whole milk,0.0121,0.3902,1.527,0.0042,1.2208
+hygiene articles → whole milk,hygiene articles,whole milk,0.0128,0.3889,1.522,0.0044,1.2182
+brown bread → whole milk,brown bread,whole milk,0.0252,0.3887,1.5213,0.0086,1.2179
+bottled beer + bottled water → whole milk,bottled beer + bottled water,whole milk,0.0061,0.3871,1.515,0.0021,1.2147
+other vegetables → whole milk,other vegetables,whole milk,0.0748,0.3868,1.5136,0.0254,1.214
+newspapers + rolls/buns → whole milk,newspapers + rolls/buns,whole milk,0.0076,0.3866,1.513,0.0026,1.2137
+meat → whole milk,meat,whole milk,0.01,0.3858,1.51,0.0034,1.2122
+fruit/vegetable juice + rolls/buns → whole milk,fruit/vegetable juice + rolls/buns,whole milk,0.0056,0.3846,1.5052,0.0019,1.2098
+pork → whole milk,pork,whole milk,0.0222,0.3845,1.5047,0.0074,1.2095
+soda + yogurt → whole milk,soda + yogurt,whole milk,0.0105,0.3829,1.4985,0.0035,1.2064
+cat food → whole milk,cat food,whole milk,0.0088,0.3799,1.4868,0.0029,1.2006
+other vegetables + sausage → whole milk,other vegetables + sausage,whole milk,0.0102,0.3774,1.4768,0.0033,1.1957
+napkins → whole milk,napkins,whole milk,0.0197,0.3767,1.4743,0.0063,1.1944
+chocolate + soda → whole milk,chocolate + soda,whole milk,0.0051,0.3759,1.4713,0.0016,1.193
+soda + tropical fruit → whole milk,soda + tropical fruit,whole milk,0.0078,0.3756,1.47,0.0025,1.1923
+citrus fruit + pip fruit → whole milk,citrus fruit + pip fruit,whole milk,0.0052,0.375,1.4676,0.0017,1.1912
+pastry → whole milk,pastry,whole milk,0.0332,0.3737,1.4626,0.0105,1.1887
+dessert → whole milk,dessert,whole milk,0.0137,0.3699,1.4475,0.0042,1.1815
+citrus fruit → whole milk,citrus fruit,whole milk,0.0305,0.3686,1.4424,0.0094,1.179
+fruit/vegetable juice → whole milk,fruit/vegetable juice,whole milk,0.0266,0.3685,1.4422,0.0082,1.1789
+long life bakery product → whole milk,long life bakery product,whole milk,0.0135,0.3614,1.4144,0.004,1.1658
+bottled water + rolls/buns → whole milk,bottled water + rolls/buns,whole milk,0.0087,0.3613,1.4142,0.0026,1.1657
+berries → whole milk,berries,whole milk,0.0118,0.3547,1.3883,0.0033,1.1538
+frankfurter → whole milk,frankfurter,whole milk,0.0205,0.3483,1.363,0.0055,1.1423
+frozen meals → whole milk,frozen meals,whole milk,0.0099,0.3477,1.3607,0.0026,1.1413
+shopping bags + yogurt → whole milk,shopping bags + yogurt,whole milk,0.0053,0.3467,1.3567,0.0014,1.1395
+newspapers → whole milk,newspapers,whole milk,0.0274,0.3427,1.3411,0.007,1.1326
+chocolate → whole milk,chocolate,whole milk,0.0167,0.3361,1.3152,0.004,1.1213
+fruit/vegetable juice + soda → whole milk,fruit/vegetable juice + soda,whole milk,0.0061,0.3315,1.2973,0.0014,1.1136
+waffles → whole milk,waffles,whole milk,0.0127,0.3307,1.2942,0.0029,1.1123
+other vegetables + shopping bags → whole milk,other vegetables + shopping bags,whole milk,0.0076,0.3289,1.2874,0.0017,1.1094
+grapes → whole milk,grapes,whole milk,0.0073,0.3273,1.2808,0.0016,1.1067
+coffee → whole milk,coffee,whole milk,0.0187,0.3222,1.2611,0.0039,1.0985
+sausage → whole milk,sausage,whole milk,0.0299,0.3182,1.2453,0.0059,1.0919
+frankfurter + rolls/buns → whole milk,frankfurter + rolls/buns,whole milk,0.006,0.3122,1.2217,0.0011,1.0824
+bottled water → whole milk,bottled water,whole milk,0.0344,0.3109,1.2169,0.0061,1.0804
+rolls/buns → whole milk,rolls/buns,whole milk,0.0566,0.3079,1.205,0.0096,1.0757
